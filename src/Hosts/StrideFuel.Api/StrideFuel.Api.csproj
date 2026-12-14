@@ -1,0 +1,12 @@
+<!-- The monolith API. Stage 0: empty, only /health and /alive. -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Npgsql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Aspire\StrideFuel.ServiceDefaults\StrideFuel.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>

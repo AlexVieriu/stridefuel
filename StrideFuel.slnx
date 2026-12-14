@@ -1,2 +1,13 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Aspire/">
+    <Project Path="src/Aspire/StrideFuel.AppHost/StrideFuel.AppHost.csproj" />
+    <Project Path="src/Aspire/StrideFuel.ServiceDefaults/StrideFuel.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/Hosts/">
+    <Project Path="src/Hosts/StrideFuel.Api/StrideFuel.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StrideFuel.AppHost.Tests/StrideFuel.AppHost.Tests.csproj" />
+  </Folder>
 </Solution>
