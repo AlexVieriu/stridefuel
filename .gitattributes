@@ -1,0 +1,2 @@
+# Store text files with LF in git; Git converts them for each OS on checkout
+* text=auto

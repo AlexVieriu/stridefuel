@@ -1,0 +1,10 @@
+<!-- Central package management: every NuGet version is set once, here.
+     Projects then use <PackageReference Include="X" /> without a Version. -->
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Package versions are added here as projects need them (Stage 0: Aspire, tests). -->
+  </ItemGroup>
+</Project>

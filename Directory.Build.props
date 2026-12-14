@@ -1,0 +1,17 @@
+<!-- Applies to every project under this folder: one place for the shared build settings. -->
+<Project>
+  <PropertyGroup>
+    <!-- .NET 11 (plan §10); upgrade to .NET 12 LTS in Nov 2027 -->
+    <TargetFramework>net11.0</TargetFramework>
+    <!-- Warn when a value can be null and the code doesn't check it -->
+    <Nullable>enable</Nullable>
+    <!-- Common usings (System, System.Linq, ...) are added automatically -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- A warning fails the build: problems get fixed, not ignored -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- The newest code-analysis rules that ship with the SDK -->
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <!-- Also check code style (.editorconfig) during the build, not only in the IDE -->
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+</Project>
