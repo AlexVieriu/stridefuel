@@ -1,5 +1,4 @@
-<!-- Shared setup every .NET service calls once: telemetry, health checks, service discovery, resilience.
-     Our own project (not a NuGet package), so we can change it. -->
+<!-- Shared setup that every service calls once. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

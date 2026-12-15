@@ -1,15 +1,14 @@
 var builder = WebApplication.CreateBuilder(args);
 
-// Telemetry + health checks + service discovery + resilience (StrideFuel.ServiceDefaults).
+// Telemetry, health checks, service discovery, resilience.
 builder.AddServiceDefaults();
 
-// NpgsqlDataSource from ConnectionStrings:stridefuel (set by the AppHost).
-// Also adds a Postgres health check, so /health is Unhealthy when the database is down.
+// Postgres connection + its health check.
 builder.AddNpgsqlDataSource("stridefuel");
 
 var app = builder.Build();
 
-// /health (Postgres + self) and /alive (self only).
+// /health = API + Postgres. /alive = API only.
 app.MapDefaultEndpoints();
 
 app.Run();

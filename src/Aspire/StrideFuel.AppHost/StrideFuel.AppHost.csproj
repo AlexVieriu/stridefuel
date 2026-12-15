@@ -1,5 +1,4 @@
-<!-- The AppHost: local development only. F5 here starts Postgres (Docker) + the API + the Aspire dashboard.
-     Aspire 17: a plain .NET project with the Aspire.Hosting.* packages (the old Aspire.AppHost.Sdk is obsolete, ASPIRE012). -->
+<!-- Local development only. No Aspire.AppHost.Sdk: obsolete in Aspire 17 (ASPIRE012). -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

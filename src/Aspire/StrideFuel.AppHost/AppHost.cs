@@ -1,15 +1,12 @@
-// Starts the whole app locally and wires the parts together (orchestration). Not used in production.
+// Starts the whole app on the dev PC. Not used in production.
 var builder = DistributedApplication.CreateBuilder(args);
 
-// Postgres in a Docker container, with one database: "stridefuel".
-// A data volume keeps the data when the container restarts.
+// PostgreSQL in Docker; the volume keeps the data after a restart.
 var db = builder.AddPostgres("postgres")
     .WithDataVolume()
     .AddDatabase("stridefuel");
 
-// The API, by path (relative to this AppHost folder). Aspire 17 replaced AddProject<Projects.X>() with this.
-// It gets the connection string as ConnectionStrings__stridefuel (WithReference)
-// and starts only after Postgres answers (WaitFor). The dashboard shows it green when /health is OK.
+// WithReference = passes the connection string. WaitFor = starts after Postgres is healthy.
 builder.AddDotnetProject("api", "../../Hosts/StrideFuel.Api/StrideFuel.Api.csproj")
     .WithReference(db)
     .WaitFor(db)
@@ -17,5 +14,5 @@ builder.AddDotnetProject("api", "../../Hosts/StrideFuel.Api/StrideFuel.Api.cspro
 
 builder.Build().Run();
 
-// Public so the smoke test (StrideFuel.AppHost.Tests) can point at this assembly.
+// Public for the smoke test.
 public partial class Program;

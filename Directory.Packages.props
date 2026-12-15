@@ -1,16 +1,15 @@
-<!-- Central package management: every NuGet version is set once, here.
-     Projects then use <PackageReference Include="X" /> without a Version. -->
+<!-- Every NuGet version is set once, here. -->
 <Project>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup Label="Aspire">
-    <!-- AppHost: the orchestrator itself + starting .NET projects by path (AddDotnetProject) -->
+    <!-- AppHost; .Dotnet = AddDotnetProject -->
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
     <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
     <!-- AppHost: Postgres in Docker -->
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.1" />
-    <!-- API: Npgsql data source + health check + traces, configured from the AppHost connection string -->
+    <!-- API: Postgres connection + health check -->
     <PackageVersion Include="Aspire.Npgsql" Version="17.0.1" />
     <!-- Tests: start the whole AppHost inside a test -->
     <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.1" />
