@@ -26,6 +26,13 @@ jobs:
 
       - run: dotnet build StrideFuel.slnx --no-restore -c Release
 
+      # A new Linux runner doesn't trust the dev HTTPS certificate, so /health calls would fail.
+      - name: Trust the dev HTTPS certificate
+        run: |
+          export SSL_CERT_DIR="$HOME/.aspnet/dev-certs/trust:/usr/lib/ssl/certs"
+          echo "SSL_CERT_DIR=$SSL_CERT_DIR" >> "$GITHUB_ENV"
+          dotnet dev-certs https --trust
+
       # The smoke test starts Postgres in Docker.
       - run: dotnet test --solution StrideFuel.slnx --no-build -c Release
 
