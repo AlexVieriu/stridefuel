@@ -1,0 +1,11 @@
+#!/bin/sh
+# Stops a direct push to main: changes reach main only through a PR (ADR 0008).
+# Turn it on once per clone: git config core.hooksPath .githooks
+while read -r local_ref local_sha remote_ref remote_sha
+do
+  if [ "$remote_ref" = "refs/heads/main" ]; then
+    echo "STOP: no direct push to main. Push your branch and open a PR (ADR 0008)." >&2
+    exit 1
+  fi
+done
+exit 0
