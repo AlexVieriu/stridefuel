@@ -58,9 +58,47 @@ StrideFuel.Engine/
 | Rule | Implementation |
 |---|---|
 | Screening | PAR-Q+ at sign-up; 18+ only |
-| Calorie floor | Never below minimum kcal / BMR × factor |
+| Calorie floor | Never below the higher of 1,200 kcal (women) / 1,500 (men) and BMR, checked last (see [Calorie floor](#calorie-floor)) |
 | Weight goals | No goal below a healthy BMI; no deficit if underweight |
 | RED-S | Low energy availability → block deficit + warn |
 | Load spikes | Cap weekly increase (V1: max +12% vs the last 3 weeks); ACWR warning from V1.1 |
 | Injury | Pain check-in → triage → reduce / pause plan |
 | Disclaimer | Wellness app, not medical advice |
+
+## Calorie floor
+
+The lowest kcal we ever show = the higher of **1,200 (women) / 1,500 (men)** and **BMR** (kcal the body burns at rest, Mifflin-St Jeor).
+It runs **last**, on each day's final number, after every other step (long-run move, carb loading). Sources: [sources.md](sources.md).
+
+Example: Ana's rest day in a long-run week. Her 590 kcal/day deficit is off on the long-run day (90+ min), so 590 ÷ 6 ≈ 98 more
+goes on each other day.
+
+```
+╭────────────────────────────╮                    ╭────────────────────────────╮                    ╭────────────────────────────╮
+│                            │                    │                            │                    │                            │
+│   ANA'S REST DAY TARGET    │   long run gets    │   REST DAY AFTER THE MOVE  │   floor checked    │   SHOWN ON TODAY SCREEN    │
+│                            │   no deficit:      │                            │   last             │                            │
+│   1,410 kcal               │ ─────────────────► │   1,410 − 98 = 1,312 kcal  │ ─────────────────► │   max(1,200, 1,440)        │
+│                            │   its 590 kcal     │                            │                    │                            │
+│   (with the 590 deficit)   │   → 6 days × 98    │   under her BMR 1,440  ✘   │                    │   = 1,440 kcal  ✔          │
+│                            │                    │                            │                    │                            │
+╰────────────────────────────╯                    ╰────────────────────────────╯                    ╰────────────────────────────╯
+```
+
+| Person | BMR | Maintenance | Floor | Shown |
+|---|---|---|---|---|
+| Ana · F 30 · 165 cm · 72 kg | 1,440 | 2,201 | 1,440 (BMR) | 1,610 normal day · 1,440 rest day in a long-run week |
+| Woman · 65 · 150 cm · 50 kg | 952 | 1,308 | 1,200 (minimum) | 1,200 |
+| Woman · 80 · 150 cm · 50 kg | ~880 | ~1,190 | 1,200 (minimum) | 1,200, no deficit + message |
+
+- **Floor at or above maintenance** (kcal that keep the weight): no deficit; show "Eating less isn't safe for you. Kcal stay steady."
+- **Cost:** a slightly slower weight loss in some weeks; safety wins (plan §1.0).
+
+## Where the engine differs from the prototype (`ComeBack-430-RO.html`)
+
+The golden cases are copied from the prototype's numbers. Without this list, a test whose number differs from the prototype looks like a
+bug, when it's a fix.
+
+| Rule | Prototype | Engine |
+|---|---|---|
+| Calorie floor | Fixed 1,400 / 1,700 (rest day 1,350 / 1,650), checked **before** the long-run move: Ana's rest day → 1,312 | Higher of 1,200 / 1,500 and BMR, checked **last**: Ana's rest day → 1,440 |
