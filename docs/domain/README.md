@@ -70,8 +70,8 @@ StrideFuel.Engine/
 The lowest kcal we ever show = the higher of **1,200 (women) / 1,500 (men)** and **BMR** (kcal the body burns at rest, Mifflin-St Jeor).
 It runs **last**, on each day's final number, after every other step (long-run move, carb loading). Sources: [sources.md](sources.md).
 
-Example: Ana's rest day in a long-run week. Her 590 kcal/day deficit is off on the long-run day (90+ min), so 590 ÷ 6 ≈ 98 more
-goes on each other day.
+Example: Ana's rest day. A normal rest day is 1,410 kcal, already under her BMR (1,440). In a long-run week it drops further: her
+590 kcal/day deficit is off on the long-run day (90+ min), so 590 ÷ 6 ≈ 98 more goes on each other day. Both cases end at 1,440.
 
 ```
 ╭────────────────────────────╮                    ╭────────────────────────────╮                    ╭────────────────────────────╮
@@ -87,9 +87,9 @@ goes on each other day.
 
 | Person | BMR | Maintenance | Floor | Shown |
 |---|---|---|---|---|
-| Ana · F 30 · 165 cm · 72 kg | 1,440 | 2,201 | 1,440 (BMR) | 1,610 normal day · 1,440 rest day in a long-run week |
-| Woman · 65 · 150 cm · 50 kg | 952 | 1,308 | 1,200 (minimum) | 1,200 |
-| Woman · 80 · 150 cm · 50 kg | ~880 | ~1,190 | 1,200 (minimum) | 1,200, no deficit + message |
+| Ana · F 30 · 165 cm · 72 kg · 25 km/week | 1,440 | 2,201 | 1,440 (BMR) | training day 1,760 · rest day 1,440 (not 1,410, or 1,312 in a long-run week) |
+| Woman · 65 · 150 cm · 50 kg · 10 km/week | 952 | 1,308 | 1,200 (minimum) | 1,200 (small deficit: 108) |
+| Woman · 80 · 150 cm · 50 kg · walks 5 km/week | 877 | 1,175 | 1,200 (minimum) | 1,200, no deficit + message |
 
 - **Floor at or above maintenance** (kcal that keep the weight): no deficit; show "Eating less isn't safe for you. Kcal stay steady."
 - **Cost:** a slightly slower weight loss in some weeks; safety wins (plan §1.0).
@@ -101,4 +101,4 @@ bug, when it's a fix.
 
 | Rule | Prototype | Engine |
 |---|---|---|
-| Calorie floor | Fixed 1,400 / 1,700 (rest day 1,350 / 1,650), checked **before** the long-run move: Ana's rest day → 1,312 | Higher of 1,200 / 1,500 and BMR, checked **last**: Ana's rest day → 1,440 |
+| Calorie floor | Fixed 1,400 / 1,700 (rest day 1,350 / 1,650), checked **before** the long-run move: Ana's rest day → 1,410 (normal week), 1,312 (long-run week) | Higher of 1,200 / 1,500 and BMR, checked **last**: Ana's rest day → 1,440 in both weeks |
