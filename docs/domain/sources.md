@@ -4,8 +4,20 @@ Every number the engine uses for health or safety names its source here. Checked
 
 | Rule | Source | What it says | Checked |
 |---|---|---|---|
-| Calorie floor: 1,200 (women) / 1,500 (men) | [Harvard Health: Calorie counting made easy](https://www.health.harvard.edu/staying-healthy/calorie-counting-made-easy) (Apr 3, 2024; reviewed by Howard E. LeWine, MD) | Intake should not fall below 1,200 a day in women or 1,500 in men, except under a health professional's supervision; too few calories deprive you of needed nutrients | 2026-12-18 |
-| Calorie floor: BMR | Mifflin-St Jeor formula (already used by the prototype) | BMR = 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Formula from the prototype; paper not opened yet |
-| RED-S (phase 1) | [IOC 2023 consensus statement on REDs](https://pubmed.ncbi.nlm.nih.gov/37752011/), Br J Sports Med 2023;57(17) | Defines energy availability; the exact threshold is not checked yet | Exists; threshold not checked |
-| NEAT factor (open, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit a factor that adds training separately | — | — |
-| User mix (demand test) | [Eurostat: Overweight and obesity, BMI statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php/Overweight_and_obesity_-_BMI_statistics) | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary only |
+| Floor: 1,200 (F) / 1,500 (M) | [Harvard: calorie counting][harvard-count] (2024) | Not below 1,200 / 1,500 a day unless supervised (nutrients) | 2026-12-18 |
+| BMR (R1, floor) | Mifflin-St Jeor formula (used by the prototype) | 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Paper not opened |
+| Deficit limit B: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
+| Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
+| No deficit on a 90+ min run (R7) | [Joint position, 2016][acsm-2016] (AND, DC, ACSM) | Not found yet (memory: carb loading > 90 min) | Paper exists |
+| NEAT 1.3 (R2, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
+| RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Defines energy availability; threshold not checked | Exists |
+| User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary |
+
+AND = Academy of Nutrition and Dietetics · DC = Dietitians of Canada · ACSM = American College of Sports Medicine.
+
+[harvard-count]: https://www.health.harvard.edu/staying-healthy/calorie-counting-made-easy "Apr 3, 2024; reviewed by Howard E. LeWine, MD"
+[harvard-deficit]: https://www.health.harvard.edu/staying-healthy/calorie-deficit-explained-is-it-a-safe-sustainable-approach-to-weight-loss
+[uh]: https://www.uhhospitals.org/blog/articles/2026/05/a-safe-guide-to-eating-in-a-calorie-deficit
+[acsm-2016]: https://pubmed.ncbi.nlm.nih.gov/26917108/ "Nutrition and Athletic Performance"
+[ioc-reds]: https://pubmed.ncbi.nlm.nih.gov/37752011/
+[eurostat]: https://ec.europa.eu/eurostat/statistics-explained/index.php/Overweight_and_obesity_-_BMI_statistics
