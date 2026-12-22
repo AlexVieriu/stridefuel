@@ -19,12 +19,12 @@ Pain or 2 missed weeks → back to Normal.
 |---|---|---|---|
 | 5 km | 12 weeks | 4–11 = ✓ · under 4 = ⛔ | 12 weeks |
 | 10 km | 12 | 4–11 = ⚠ · under 4 = ⛔ | 14 (with ⚠) |
-| 16 km · half | 12 | ⛔ | 20 · 23 |
+| Half | 12 | ⛔ | 23 |
 | Marathon | 16 | ⛔ | [Who can start](#who-can-start-a-marathon-plan) |
 
 - **Race block** = the last weeks, counted back from the race.
 - **Preparation** = the weeks before the block, never longer than the block. More time → the app adds a race or a test on the way:
-  a half before a marathon, a 10 km before a half or 16 km, a 5 km test before a 10 km.
+  a half before a marathon, a 10 km before a half, a 5 km test before a 10 km.
 - **From zero, or under 13 km a week:** 8 run/walk weeks first (minutes, 3 days a week), on top of the preparation.
   "At least" for 5 km = 8 + 4. For the others = the first weeks where the peak passes the smallest peak below (half: 20 reach 25 km, 23 reach 31).
 
@@ -33,7 +33,7 @@ Pain or 2 missed weeks → back to Normal.
 | Step | Rule | Source |
 |---|---|---|
 | First race | km now × 1.3 (Beginner) or × 1.5 (Intermediate, Advanced) × 1.05^(0.75 × weeks before the race block**) | O |
-| First race = 16 km or half | never under what someone from zero reaches at the same point, up to the smallest peak* | O |
+| First race = half | never under what someone from zero reaches at the same point, up to the smallest peak* | O |
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
 | Normal limit | the table below × most run days picked (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
 | From zero, up to 10 km | at most 28 km (longer races: the Normal limit) | O |
@@ -48,17 +48,16 @@ Pain or 2 missed weeks → back to Normal.
 | Half | 55 / 75 / 105 km | 120 km | 30 km |
 | Marathon | 75 / 90 / 105 km | 135 km | 50 km |
 
-\* From 13 km a week: half = 15 weeks (23 from zero − 8 run/walk weeks), 16 km = 12.  
+\* From 13 km a week: half = 15 weeks (23 from zero − 8 run/walk weeks).  
 \*\* All the weeks from today to the race block, counted before the app adds a race on the way.
-Distances between two rows: in proportion (16 km sits between 10 km and half).
 
 ## Run days
 
-The user picks the **most** run days (3–6). The km of the week decide how many are used, never more than picked.
+The user picks the **most** run days (3–6, or 7 for more than 115 km a week). The km of the week decide how many are used, never more than picked.
 
 | Km a week (Normal) | up to 40 | 41–63 | 64–100 | 101–115 | above 115 |
 |---|---|---|---|---|---|
-| Run days | 3 | 4 | 5 | 6 | 7, only if the user picks it |
+| Run days | 3 | 4 | 5 | 6 | 7 |
 
 - **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
 - **More km** has its own "most run days", with 6 as the default.
@@ -124,7 +123,7 @@ Examples:
 |---|---|---|
 | Long run | 30% of the week (25% from 64 km), at most 150 min | D |
 | Long run with few run days | 3 days: 40% of the week · 4 days: 30% also from 64 km | O |
-| Long run, last 10 weeks before 16 km or longer | 40% of the week (30% from 64 km); 16 km and half: only up to 75% of the race km | O |
+| Long run, last 10 weeks before a half or marathon | 40% of the week (30% from 64 km); half: only up to 16 km (75% of the race) | O |
 | Long run, growth | at most 3 km more than the longest of the last 4 weeks | O |
 | Threshold | 10% of the week, and 30 min (up to 64 km) · 36 (up to 113 km) · 45 (above) | D |
 | Interval | 8% of the week, at most 10 km | D |
@@ -137,9 +136,9 @@ Examples:
 | Race | Weeks before | Race week, without the race | Weeks after | Next load week |
 |---|---|---|---|---|
 | 5 km, 10 km | – | 40% | 60% | 72% |
-| 16 km, half | 65% | 40% | 45% · 65% | 72% |
+| Half | 65% | 40% | 45% · 65% | 72% |
 | Marathon | 75% · 60% | 30% | 35% · 50% · 65% | 72% |
-| **On the way** (16 km or half) | 80% | 40% | 70% | 80% |
+| **Half on the way** | 80% | 40% | 70% | 80% |
 
 With More km, the next load week is always 80%. All of these are our own numbers (O).
 
