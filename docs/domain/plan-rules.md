@@ -124,7 +124,7 @@ Examples:
 | Weekly growth cap | at most +12% over the biggest of the last 3 weeks | O |
 | Growth limit (Normal) | hold 3 weeks, then + 1.6 km for each weekly run, at most + 16 km. From zero it starts at 13 km | D |
 | After a race | km already reached before the race don't count for the Normal growth limit | O |
-| Growth limit (More km) | first race: at most 20% above Normal · later races: one step (as above) every 4 weeks | O |
+| Growth limit (More km) | first race: at most 20% above Normal · later races: one step (as above) every 4 weeks, never under Normal | O |
 | Shape | preparation climbs to 80% of the peak, the race block goes from 80% to 100% | O |
 
 ## Sessions
