@@ -17,7 +17,7 @@ prototype: [README.md](README.md), "Where the engine differs".
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
 | | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
-| P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
+| P6 | **Weight factor** = kg before ÷ kg after; no weight counts below BMI 22 (our limit). No race or test yet: factor 1 (our rule) | Daniels |
 | | Predicted VDOT (with P8) stops at the higher of **55** and own test + 3. Own test over 55: weight loss doesn't count | ⚠ our estimate |
 | P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 | P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |

@@ -185,7 +185,7 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Age under 18 or over 90 · height under 130 or over 220 cm · over 140 km a week now (7 days × 20 km) | ⛔ |
 | BMI over 45 (160 cm: 115.2 kg · 177 cm: 140.9 · 190 cm: 162.4) | ⛔ + the highest kg for this height. A doctor's OK doesn't open it (O) |
 | BMI under 16 (177 cm: 50.2 kg) | ⛔ see a doctor first (O) |
-| From zero, or under 13 km a week: can't walk 30 minutes without stopping | ⛔ walk first, then the run/walk weeks (O) |
+| From zero, or under 13 km a week: can't walk 45 minutes without stopping | ⛔ walk first, then the run/walk weeks (O) |
 | A normal run (not the long run) over 120 min | ⚠ more run days make it shorter, or it is a lot for this pace |
 | Weeks since the race before, without its recovery weeks: fewer than the race block | ⚠ "only 8 weeks" · ⛔ when none are left |
 | Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
@@ -197,6 +197,7 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Intermediate or Advanced without a race or test | ⛔ enter one, or choose Beginner: without it the app can't know the speed |
 | A plan that reaches 7 run days | ⚠ no rest day + when it starts |
 | A prediction that reaches the P6 limit | "The estimate stops at VDOT 55 (or your test + 3). Only your own test or race can show more." |
+| No race or test yet (From zero, Beginner) | Starts at VDOT 20 = 10 km in 1:28:54. Losing weight makes the plan faster only after the first race or test (O) |
 | No race time | The realistic time + the next round time: the plan trains for that one (P11) |
 | Race time (P7, P12) | ✓ realistic or ⚠ ambitious: the plan trains for it, + the realistic time and the weeks needed |
 | Race time that is very hard | Strong ⚠ + what to change: More km, a later date or an easier time. Until then the plan trains as with no race time |
