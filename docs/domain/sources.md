@@ -12,16 +12,16 @@ Checked = the date someone read the page itself.
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 7.6% slower at 5:30/km in training, 6.7% at 6:40 (ours 7.1%) | 2026-12-22 |
 | Fastest time accepted: M 12:35 · 26:11 · 56:51 · 1:59:30 | World records: 5 km · 10 km · half · marathon | [World Athletics][wa] | 2026-12-22 |
 | Fastest time accepted: F 13:54 · 28:46 · 1:02:52 · 2:09:56 | World records, same order | [World Athletics][wa]; road or track, the faster one | 2026-12-22 |
-| BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | [WHO][who] pages show 18.5 and 30; the 40 isn't there. Our km limits are our own | 2026-12-22 |
+| BMI bands 18.5 / 30 / 40 | [WHO][who] adult BMI classes | WHO pages show 18.5 and 30, not the 40. The km limits are ours | 2026-12-22 |
 | R1, BMR | [Mifflin-St Jeor 1990][mifflin] | The formula in R1, for women and men | 2026-12-22 (abstract) |
 | R2, NEAT 1.3 (plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
-| R5 B, deficit limit: 1,000 (everyone) | [UH Hospitals][uh] · [Harvard][harvard-deficit] | UH: 500–1,000 kcal a day, no split by sex. Harvard: start with 500 | 2026-12-22 |
+| R5 B, deficit limit: 1,000 (everyone) | [UH Hospitals][uh] · [Harvard][harvard-deficit] | UH: 500–1,000 kcal a day. Harvard: start with 500 | 2026-12-22 |
 | R5 C, deficit limit: 32% of maintenance | None yet (prototype number) | — | — |
 | Deficit ⚠ at 1% a week; target weight ⛔ under BMI 20 | Our rule · prototype number | — | — |
 | R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
 | R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
 | R8, floor: 1,200 (F) / 1,500 (M) | [Harvard: calorie counting][harvard-count] (2024) | Not below 1,200 / 1,500 a day unsupervised (nutrients) | 2026-12-18 |
-| RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Low energy availability harms health; the abstract gives no threshold | 2026-12-22 (abstract) |
+| RED-S (phase 1) | [IOC 2023 consensus][ioc-reds] | Low energy availability harms health; no threshold in the abstract | 2026-12-22 (abstract) |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | 2026-12-22 |
 
 AND = Academy of Nutrition and Dietetics · DC = Dietitians of Canada · ACSM = American College of Sports Medicine.
