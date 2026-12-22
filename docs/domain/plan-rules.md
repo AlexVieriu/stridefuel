@@ -1,6 +1,6 @@
 # Training plan rules
 
-How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P10.
+How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P13.
 Source: **D** = the idea or limit comes from Daniels · **O** = our own number (estimate).
 
 ## Two calculators
@@ -70,7 +70,6 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
   - A plan that stays under 1,000 km: 5, 6 and 7 can't be picked, and the form says why.
   - The peak limit × 0.7 (4 days) goes away only if the 1,000 km come before the race block starts.
   - Why: too many days at the start make people quit.
-
 - **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
 - **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
   only 1.6 km for each weekly run.
@@ -81,7 +80,7 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
 ⛔ unless all three are true (our own numbers, O). Then the app offers a 10 km or a half first, or a later date.
 
 1. **Enough time:** the Normal peak reaches the smallest peak (table above).
-2. **The user picks at least 4 run days.** With 3 days the Normal limit is 75 × 0.65 = 49 km.
+2. **The user picks at least 4 run days.** With 3 days a Beginner's Normal limit is 75 × 0.65 = 49 km.
 3. **BMI under 30** when the race block (the last 16 weeks) starts.
 
 Fewest weeks for a Beginner with 4 or more run days:
@@ -102,12 +101,14 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Weight loss at the fast pace (1% a week) | ⚠ hard to keep: more hunger, worse sleep and training. 0.5% and 0.75% = ✓ |
 | Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a later date, a higher target weight or a slower pace |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
-| Race time: goal check P7 | ✓ realistic · ⚠ ambitious · strong ⚠ very hard, with the realistic time + the weeks needed |
+| No race time | The realistic time + the next round time: the plan trains for that one (P11) |
+| Race time (P7, P12) | ✓ realistic or ⚠ ambitious: the plan trains for it, + the realistic time and the weeks needed |
+| Race time that is very hard | Strong ⚠ + what to change: More km, a later date or an easier time. Until then the plan trains as with no race time |
 | Marathon under 3 h with a peak under 80 km | ⚠ "Your km are low for this time" + the number of days that allows 80 km or more |
 | Race time that counts on losing weight | "This time depends on reaching X kg" + the time without the weight loss |
-| Race time that needs a VDOT over 55 | ⛔ until: a test or race in the last 6 weeks + a medical check in the last 12 months |
+| Race time that needs a VDOT over 55 | ⛔ until: a test or race in the last 6 weeks + a medical check in the last 12 months. No race time: only ⚠ |
 
-- **Why a very hard race time is ⚠, not ⛔:** training paces come from the fitness now, not from the goal.
+- **Why a very hard race time is ⚠, not ⛔:** the plan doesn't train for it, so the paces stay safe (P12, P13).
 - **Weeks needed** = the first number of weeks where goal VDOT ÷ expected VDOT is ≤ 1.
 - **Keeping the weight** is always allowed, also at BMI 18.5–20.
 - **Why the pace, not a fixed number of kcal:** 700 kcal a day is 1.27% a week for 50 kg, but only 0.55% for 115 kg.
@@ -117,7 +118,8 @@ Examples:
 
 - Man, 178 cm, from zero, half in 12 weeks: "⛔ You need at least 23 weeks for a half. On your date you can run a 5 km."
 - The same man, target 60 kg: "⛔ BMI 18.9 is too low. Choose at least 64 kg." (20 × 1.78² = 63.4)
-- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:55. For 55:00 you need about 19 weeks." (golden case V6)
+- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:55. You need about 19 weeks. For now the plan trains for 57:59."
+  "To train for 55:00: 10 weeks or more, or an easier time: 56:10 or slower." (golden cases V6, V10)
 
 ## From week to week
 

@@ -15,7 +15,7 @@ StrideFuel.Engine/
 │     PacePredictor (Daniels / Gilbert: golden-cases.md, P1–P4)
 │
 ├─ Zones/
-│     PaceZones (VDOT)
+│     PaceZones (VDOT: P3, P13)
 │     later: PowerZones (FTP), SwimCss
 │
 ├─ Planning/
@@ -23,7 +23,7 @@ StrideFuel.Engine/
 │     Periodization (preparation → race block → taper)
 │     SessionLibrary
 │     IntensityDistribution (80/20)
-│     GoalFeasibility
+│     GoalFeasibility (P7, P11, P12)
 │     Adaptation (missed / extra / illness)
 │
 ├─ Load/
@@ -52,6 +52,25 @@ StrideFuel.Engine/
 | Load | Weekly volume cap, session-RPE | Same rules in V1; CTL / ATL / TSB chart from V1.1 (info only) |
 | Nutrition | Weight-loss mode | Performance / maintenance mode |
 | Fueling | Water + a little carbohydrate | 60–90 g carbs/h, carb loading, sodium |
+
+## Inputs
+
+| The user enters | Used for |
+|---|---|
+| Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
+| Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
+| Km a week now, run days now, level | First weeks, peak, fewest weeks |
+| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 until the first test |
+| Races: distance + date | Weeks, race blocks, races on the way |
+| Most run days, for Normal and for More km | Run days, Normal limit |
+| Race time (optional) | P7, P11–P13 |
+| Doctor's or dietitian's OK, recent test, medical check | Open a ⛔ |
+
+| Changes during the plan | Used for |
+|---|---|
+| Km done, weight, new test or race | P9, P6, P10 |
+| Days without running | P4 |
+| Pain, 2 missed weeks | Back to Normal |
 
 ## Safety rules (property-tested)
 
@@ -92,4 +111,7 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
 | VDOT after time off | −0.4% a week after 28 days, at most 8% | Daniels: −0.3% a day without running after day 5, at most 20% |
 | Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after) |
+| Training gain | From the start VDOT for the whole plan; 0.12 after week 32 | From the VDOT of each week; 0.22 stays (P5) |
+| Marathon time | Km don't count | Counts the peak km (P8) |
+| Time the plan trains for | The goal, at most 3% over the expected VDOT | Next round time, or the user's time up to 6% (P11, P12) |
 | Weekly km | One calculator, up to 53 weeks | ✓ Normal / ⚠ More km / ⛔, up to 3 years: [plan-rules.md](plan-rules.md) |

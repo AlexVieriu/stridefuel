@@ -1,7 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V9). Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V10). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
 
 ## Kcal rules, in the order the engine runs them
@@ -119,6 +119,10 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | | Already over 75 km a week, or VDOT from a marathon: factor of the peak ÷ factor of the km now (no bonus for km already run) | |
 | P9 | **Training really done**: gain × km run ÷ km planned | ⚠ our estimate |
 | P10 | **New test or race**: its VDOT replaces the calculated one; the week count goes on | Engine |
+| P11 | **No time picked**: the plan trains for the next round time − 1 s. Steps: 5 km 30 s · 10 km 1 min · half 2 min · marathon 5 min | Our rule |
+| P12 | **Time picked**: the plan trains for it when P7 ≤ 1.06. Above: it trains for the P11 time, and the form says what to change | Our rule |
+| P13 | **Paces of a week**: P3 with VDOT of that week × (1 + (VDOT of the plan's time ÷ expected VDOT − 1) × week ÷ weeks to the race) | Our rule |
+| | Never under the VDOT of that week. The race pace grows the same way and ends exactly at the plan's time | |
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
@@ -192,10 +196,31 @@ VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
 | 18 | (16 × 0.35 + 2 × 0.22) ÷ 3 | **+2.01** | +2 |
 | 26 | (16 × 0.35 + 10 × 0.22) ÷ 3 | **+2.60** | +3 |
 
+## V10: the time the plan trains for, and its paces (P11–P13)
+
+Ana as in V6: 10 km, goal 55:00 = VDOT 35.77.
+
+| Weeks | Realistic | No time picked | 55:00 picked |
+|---|---|---|---|
+| 8 | 58:55 | trains for **57:59** | 1.085 is over 1.06: trains for **57:59** |
+| 12 | 56:19 | trains for **55:59** | 1.028: trains for **55:00** |
+| 20 | 54:44 | trains for **53:59** | 0.994: trains for **55:00** |
+
+What to change with 8 weeks: **10 weeks** or more (35.77 ÷ 33.89 = 1.056; 9 weeks: 1.070), or an easier time:
+32.98 × 1.06 = 34.96 → 56:05, rounded up to **56:10** (to 10 s for 5 and 10 km, to 1 min for longer races).
+
+Paces for 55:00 in 12 weeks (35.77 ÷ 34.80 − 1 = 0.0281):
+
+| Week | VDOT of that week | × | VDOT for the paces | Easy | 10 km pace |
+|---|---|---|---|---|---|
+| 0 | 29.35 | 1 | 29.35 | 7:33–8:24 | **6:30** |
+| 6 | 32.07 | 1 + 0.0281 × 6 ÷ 12 = 1.014 | 32.52 | 6:58–7:47 | **5:58** |
+| 12 | 34.80 | 1.0281 | 35.77 | 6:28–7:14 | **5:30** |
+
 ## Open points (they don't block the approval)
 
 | ⚠ | Question | Next step |
 |---|---|---|
 | 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
-| 2 | The exact numbers of P5, P7, P8 and P9 are our estimates | Keep as parameters; mark "estimate" in the app |
+| 2 | The exact numbers of P5, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
 | 3 | Eating less while losing weight may slow the training gain; no number found | Compare with real test results of users |
