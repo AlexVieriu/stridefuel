@@ -8,8 +8,8 @@ Every number the engine uses for health or safety names its source here. Checked
 | BMR (R1, floor) | Mifflin-St Jeor formula (used by the prototype) | 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Paper not opened |
 | Deficit limit B: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
 | Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
-| 90+ min run (R7): 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
-| 90+ min run (R7): no deficit | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
+| R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
+| R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
 | NEAT 1.3 (R2, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
 | RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Defines energy availability; threshold not checked | Exists |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary |
