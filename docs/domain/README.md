@@ -108,7 +108,7 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | Deficit rounding | Nearest 10 (can pass a limit: 1,045.6 → 1,050) | Down to 10 (1,045.6 → 1,040); day kcal stay nearest 10, half away from zero |
 | Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
 | VDOT after time off | −0.4% a week after 28 days, at most 8% | Daniels: −0.3% a day without running after day 5, at most 20% |
-| Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after), up to VDOT 55 (P6) |
+| Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after), up to the P6 limit |
 | Training gain | From the start VDOT for the whole plan; 0.12 after week 32 | From the VDOT of each week; 0.22 stays (P5) |
 | Marathon time | Km don't count | Counts the peak km (P8) |
 | Time the plan trains for | The goal, at most 3% over the expected VDOT | Next round time, or the user's time up to 6% (P11, P12) |

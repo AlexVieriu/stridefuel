@@ -7,9 +7,11 @@ Checked = the date someone read the page itself.
 |---|---|---|---|
 | P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |
 | P5: the gain slows down | Jack Daniels, ch. 2 + marathon plans (+1 VDOT every 6–8 weeks) | VDOT 45, 18 weeks: ours +2.0, his +2 | 2026-12-22 |
-| The 55 of P6; P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
+| The 55 and + 3 of P6; 75 km (Beginner) and 20 km a run in the form; P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | Search summary |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 6.7% slower (ours 7.1%) | Search summary |
+| Fastest time accepted: M 12:35 · 26:11 · 56:51 · 1:59:30 | World records: 5 km · 10 km · half · marathon | Marathon: ratification not checked | Search summary |
+| Fastest time accepted: F 13:58 · 28:46 · 1:02:52 · 2:09:56 | World records, same order | 5 km from memory; half and marathon from an older list | Not checked |
 | BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | The bands only; our km limits are our own | Page not opened |
 | R1, BMR | Mifflin-St Jeor formula (used by the prototype) | The formula in R1 | Paper not opened |
 | R2, NEAT 1.3 (plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |

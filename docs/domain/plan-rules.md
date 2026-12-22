@@ -138,7 +138,7 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Marathon | 75% · 60% | 30% | 35% · 50% · 65% | 72% |
 | **Half on the way** | 80% | 40% | 70% | 80% |
 
-With More km, the next load week is always 80%. All of these are our own numbers (O).
+With More km, the next load week is at most 80%. After a half or marathon the +12% cap keeps it lower. All our own numbers (O).
 
 **On the way** = a race before a bigger goal, chosen by the user or added by the app. It never lowers the km of the goal: the peak limit
 comes from the goal race.
@@ -149,15 +149,19 @@ Every ⛔ and ⚠ says why and what is possible instead.
 
 | The user enters | Answer |
 |---|---|
+| A target weight that isn't under the weight now, with a weight-loss pace | ⛔ type a lower target, or choose "Keep the weight" |
+| Beginner with more than 75 km a week now | ⛔ choose Intermediate, which needs a race or a test |
+| Km a week now ÷ run days now over 20 (100 km ÷ 3 days = 33 km a run) | ⛔ check the km or the run days (from 13 km a week) |
+| Last race faster than the world record for men or women ([sources.md](sources.md)) | ⛔ check the time |
 | Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
 | Losing weight to a target under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |
 | Losing weight to a target at BMI 20–22 | ⚠ below BMI 22, losing weight no longer raises the VDOT |
 | Weight loss at the fast pace (1% a week) | ⚠ hard to keep: more hunger, worse sleep and training. 0.5% and 0.75% = ✓ |
-| Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a later date, a higher target weight or a slower pace |
+| Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a slower pace (the need = kg × pace, R5; the date and the target don't change it) |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
 | Intermediate or Advanced without a race or test | ⛔ enter one, or choose Beginner: without it the app can't know the speed |
 | A plan that reaches 7 run days | ⚠ no rest day + when it starts |
-| A prediction that reaches VDOT 55 | "The estimate stops at VDOT 55. Only your own test or race can show more." (P6) |
+| A prediction that reaches the P6 limit | "The estimate stops at VDOT 55 (or your test + 3). Only your own test or race can show more." |
 | No race time | The realistic time + the next round time: the plan trains for that one (P11) |
 | Race time (P7, P12) | ✓ realistic or ⚠ ambitious: the plan trains for it, + the realistic time and the weeks needed |
 | Race time that is very hard | Strong ⚠ + what to change: More km, a later date or an easier time. Until then the plan trains as with no race time |
@@ -176,4 +180,4 @@ Examples:
 - Man, 178 cm, from zero, half in 12 weeks: "⛔ You need at least 23 weeks for a half. On your date you can run a 5 km."
 - The same man, target 60 kg: "⛔ BMI 18.9 is too low. Choose at least 64 kg." (20 × 1.78² = 63.4)
 - Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:55. You need about 19 weeks. For now the plan trains for 57:59."
-  "To train for 55:00: 10 weeks or more, or an easier time: 56:10 or slower." (golden cases V6, V10)
+  "To train for 55:00: 10 weeks or more, or an easier time: 56:10 or slower." (golden cases V6, V10: exactly 0.5 kg a week)

@@ -18,7 +18,7 @@ prototype: [README.md](README.md), "Where the engine differs".
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
 | | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
-| | Predicted VDOT (km factor P8 included) stops at **55**. Own test over 55: training counts, weight loss doesn't | ⚠ our estimate |
+| | Predicted VDOT (with P8) stops at the higher of **55** and own test + 3. Own test over 55: weight loss doesn't count | ⚠ our estimate |
 | P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 | P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |
 | | Already over 75 km a week, or VDOT from a marathon: factor of the peak ÷ factor of the km now (no bonus for km already run) | |
@@ -196,5 +196,5 @@ Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
 | ⚠ | Question | Next step |
 |---|---|---|
 | 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
-| 2 | The exact numbers of P5, the 55 of P6, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
+| 2 | The exact numbers of P5, the 55 and + 3 of P6, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
 | 3 | Eating less while losing weight may slow the training gain; no number found | Compare with real test results of users |
