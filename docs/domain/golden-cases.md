@@ -1,7 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft**, kcal only; the 10 km goal and VDOT come next. Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft**: kcal (K1–K6), VDOT and the 10 km goal (V1–V6). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
 
 ## Kcal rules, in the order the engine runs them
@@ -94,8 +94,61 @@ The formula gives 830 (rest) and 1,080 (run days), all under 1,200 → **1,200 e
 BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floor 1,200 ≥ maintenance 1,175 → **no deficit**, and the message
 "Eating less isn't safe for you. Kcal stay steady." · **1,200 every day**: 25 above maintenance, because the minimum protects nutrients.
 
+## VDOT rules (running fitness as one number; Daniels / Gilbert)
+
+| # | Rule | Status |
+|---|---|---|
+| P1 | **VDOT from a race**: speed v (m/min), time t (min): VO2 = −4.6 + 0.182258 v + 0.000104 v² | Daniels / Gilbert |
+| | share of max = 0.8 + 0.1894393 e^(−0.012778 t) + 0.2989558 e^(−0.1932605 t) · VDOT = VO2 ÷ share | |
+| P2 | **Predicted time** = the time whose VDOT equals the runner's VDOT (solved by bisection) | Daniels / Gilbert |
+| P3 | **Paces** = the speed at VDOT × share: Easy 62–70% · Threshold 88% · Interval 97.5% · Repetition 106% | Daniels |
+| P4 | **Old race**: after 28 days the VDOT drops 0.4% a week, at most 8% | ⚠ prototype only |
+| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17–32) · +0.12 (33+), × (52 − VDOT) ÷ 32, kept in 0.25–1 | ⚠ prototype only |
+| P6 | **Weight factor** = 1 + 0.65 × (kg before ÷ kg after − 1); neither weight counts below BMI 22 | ⚠ prototype only |
+| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard + realistic time | ⚠ prototype only |
+
+Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
+
+## V1–V3: from a race result to paces
+
+| Case | Input | Expected |
+|---|---|---|
+| V1 | Ana runs 10 km in 65:00 | VDOT **29.35** |
+| V2 | 5 km in 30:00 | VDOT **30.82** → predicted 10 km **1:02:23** |
+
+**V3: paces (min:s per km) and the predicted 10 km**
+
+| VDOT | Easy (Today: "Easy run 6 km") | Threshold | Interval | Repetition | 10 km |
+|---|---|---|---|---|---|
+| 20 (beginner) | 10:20–11:16 | 8:45 | 8:06 | 7:36 | 1:28:54 |
+| 29.35 (Ana) | 7:47–8:32 | 6:31 | 6:01 | 5:37 | 1:05:00 |
+| 40 | 6:07–6:44 | 5:06 | 4:41 | 4:23 | 50:01 |
+| 60 (very fit) | 4:25–4:52 | 3:40 | 3:23 | 3:09 | 35:22 |
+
+## V4–V5: old race, weight change
+
+| Case | Input | Calculation | Expected |
+|---|---|---|---|
+| V4a | Ana's 65:00 race, 70 days old | 29.35 × (1 − (70 − 28) ÷ 7 × 0.4%) = 29.35 × 0.976 | **28.64** |
+| V4b | the same race, 200 days old | drop capped at 8%: 29.35 × 0.92 | **27.00** |
+| V5a | Ana 72 → 66 kg | 1 + 0.65 × (72 ÷ 66 − 1) | × **1.059** |
+| V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 1 + 0.65 × (72 ÷ 59.9 − 1) | × **1.131** |
+| V5c | Man 1.80 m, 150 → 120 kg | 1 + 0.65 × (150 ÷ 120 − 1) | × **1.163** |
+
+## V6: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
+
+Start VDOT 29.35. End VDOT = (29.35 + training gain) × weight factor. End weight = what her weight plan reaches.
+
+| Weeks | Training gain (P5) | End weight | End VDOT | Goal ÷ end | Verdict |
+|---|---|---|---|---|---|
+| 8 | +1.98 | 68 kg | 32.53 | 1.100 | **Very hard**, realistic ~59:37 |
+| 12 | +2.97 | 66 kg | 34.23 | 1.045 | **Ambitious, but possible** |
+| 20 | +4.59 | 66 kg | 35.94 | 0.995 | **Realistic** |
+
 ## Open (before this file leaves draft)
 
 | ⚠ | Question | Next step |
 |---|---|---|
 | 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Park in plan §17; the numbers stay parameters |
+| 2 | P4–P7 are prototype rules with no source (old race, training gain, weight factor, goal bands) | Keep as parameters; mark "estimate" in the app |
+| 3 | P1–P3: check the numbers against Daniels' published VDOT table | Spot-check 3 rows (VDOT 30, 40, 50) |
