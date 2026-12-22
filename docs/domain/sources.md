@@ -8,6 +8,8 @@ Every number the engine uses for health or safety names its source here. Checked
 | BMR (R1, floor) | Mifflin-St Jeor formula (used by the prototype) | 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Paper not opened |
 | Deficit limit B: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
 | Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
+| Deficit ⚠ at 1% a week; target weight ⛔ under BMI 20 | Our rule · prototype number | — | — |
+| BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | The bands only; our km limits are our own | Page not opened |
 | R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
 | R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
 | P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |

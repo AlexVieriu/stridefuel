@@ -30,13 +30,15 @@ Calculations use exact values (BMR 1,440.25, not 1,440); only the results above 
 | Case | Person | Pace (weight lost per week) | Runs (km, minutes) |
 |---|---|---|---|
 | K1 | Ana · F · 30 · 165 cm · 72 kg | moderate 0.75% = 0.54 kg | Tue 6 · Thu 6 · Sat 7.5 (60 min) · Sun 5.5 = 25 km |
-| K2 | Ana, a bigger week | same | Tue 9 · Thu 9 · Sat 12 (95 min) · Sun 10 = 40 km |
+| K2 | Ana, a bigger week | same | Tue 9 · Thu 9 · Sat 12 (96 min) · Sun 10 = 40 km |
 | K3 | Maria · F · 40 · 170 cm · 95 kg | fast 1% = 0.95 kg | Tue 8 · Wed 6 · Thu 8 · Sat 12 (105 min) · Sun 6 = 40 km |
 | K4 | Ion · M · 40 · 180 cm · 110 kg | fast 1% = 1.10 kg | same as Maria = 40 km |
 | K5 | Woman · 65 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Tue 5 · Sat 5 = 10 km |
 | K6 | Woman · 80 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Sat 5 (run-walk) |
 
 Long runs in K1–K4 follow the 30% limit ([plan-rules.md](plan-rules.md)). K5 and K6 test only the kcal floor.
+K3 and K4 need over 1,000 kcal a day (A = 1,045 and 1,210), so the program form blocks them. They test the second safety net: the engine
+caps the deficit for any input, for example a plan saved before a rule changed.
 
 ## K1: Ana, normal week (long run 60 min)
 
@@ -60,7 +62,7 @@ Real deficit: (2,129.5 × 7 − 11,240) ÷ 7 = **524 a day**. The floor adds 160
 - Sat: no deficit → 1,872.3 + 12 × 72 (= 864) = **2,740**.
 - Move: 590 × 1 ÷ 6 = **98.3** a day; 590 + 98.3 = 688.3 stays under min(B, C) = 730.8.
 
-| | Mon rest | Tue 9 km | Wed rest | Thu 9 km | Fri rest | Sat 12 km, 95 min | Sun 10 km | Week |
+| | Mon rest | Tue 9 km | Wed rest | Thu 9 km | Fri rest | Sat 12 km, 96 min | Sun 10 km | Week |
 |---|---|---|---|---|---|---|---|---|
 | 1,872.3 + run − 590 − 98.3 | 1,180 | 1,830 | 1,180 | 1,830 | 1,180 | 2,740 (no deficit) | 1,900 | |
 | **Shown (after floor)** | **1,440** | **1,830** | **1,440** | **1,830** | **1,440** | **2,740** | **1,900** | **12,620** |
@@ -111,7 +113,7 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17–32) · +0.12 (33+), × (52 − VDOT) ÷ 32, kept in 0.25–1 | ⚠ our estimate |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
-| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard + realistic time + weeks needed | ⚠ our estimate |
+| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
@@ -124,7 +126,7 @@ Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces
 
 **V3: paces (min:s per km) and the predicted 10 km**
 
-| VDOT | Easy (Today: "Easy run 6 km") | Threshold | Interval | Repetition | 10 km |
+| VDOT | Easy | Threshold | Interval | Repetition | 10 km |
 |---|---|---|---|---|---|
 | 20 (beginner) | 10:03–11:07 | 8:45 | 8:25 | 8:05 | 1:28:54 |
 | 29.35 (Ana) | 7:33–8:24 | 6:31 | 6:07 | 5:47 | 1:05:00 |
@@ -153,9 +155,9 @@ Start VDOT 29.35. End VDOT = (29.35 + training gain) × weight factor. End weigh
 
 Weeks needed for "realistic" = **14**: (29.35 + 3.47) × 72 ÷ 66 = 35.80 ≥ 35.77 (13 weeks: 35.53).
 
-## Open (before this file leaves draft)
+## Open points (they don't block the approval)
 
 | ⚠ | Question | Next step |
 |---|---|---|
-| 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Park in plan §17; the numbers stay parameters |
+| 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
 | 2 | P5 and P7 (training gain, goal bands) have no source | Keep as parameters; mark "estimate" in the app |
