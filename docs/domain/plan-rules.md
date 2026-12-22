@@ -67,7 +67,7 @@ The BMI steps are the usual health bands; what we do at each step is our own rul
 
 ## Run days
 
-The user picks the **most** run days (3–6, or 7 for more than 115 km a week). The km of the week decide how many are used, never more than picked.
+The user picks the **most** run days (3–7). The km of the week decide how many are used, never more than picked.
 
 | Km a week (Normal) | up to 40 | 41–63 | 64–100 | 101–115 | above 115 |
 |---|---|---|---|---|---|
@@ -83,6 +83,9 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
   - Why: too many days at the start make people quit.
 - **Already running more days?** The app keeps them: the most run days can't be fewer than the run days now, in Normal and More km.
   Under 20 km a week the plan uses at most 4, and the form says why: 13 km ÷ 5 = 2.6 km a run is too short.
+- **With experience (O):** 6 or 7 picked → from week 130 of the plan, one more day every 4 weeks, up to the days picked.
+  Same in Normal and More km. The weekly km don't change; the runs still average 4 km or more. Extra days = easy runs.
+  Example: from zero, 7 picked, marathon in week 156: Normal has 4 days, then 5 (week 130), 6 (134) and 7 (138).
 - **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
   only 1.6 km for each weekly run.
 - **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
@@ -152,6 +155,9 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Weight loss at the fast pace (1% a week) | ⚠ hard to keep: more hunger, worse sleep and training. 0.5% and 0.75% = ✓ |
 | Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a later date, a higher target weight or a slower pace |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
+| Intermediate or Advanced without a race or test | ⛔ enter one, or choose Beginner: without it the app can't know the speed |
+| A plan that reaches 7 run days | ⚠ no rest day + when it starts |
+| A prediction that reaches VDOT 55 | "The estimate stops at VDOT 55. Only your own test or race can show more." (P6) |
 | No race time | The realistic time + the next round time: the plan trains for that one (P11) |
 | Race time (P7, P12) | ✓ realistic or ⚠ ambitious: the plan trains for it, + the realistic time and the weeks needed |
 | Race time that is very hard | Strong ⚠ + what to change: More km, a later date or an easier time. Until then the plan trains as with no race time |

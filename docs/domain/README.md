@@ -5,7 +5,7 @@ Target design, not built yet. Each rule is written in one file only; the others 
 | # | Step | Where |
 |---|---|---|
 | 1 | What the user enters | [Inputs](#inputs), below |
-| 2 | Fitness → race time, paces | [golden-cases.md](golden-cases.md): rules P1–P13, cases V1–V10 |
+| 2 | Fitness → race time, paces | [golden-cases.md](golden-cases.md): rules P1–P13, cases V1–V11 |
 | 3 | Weekly km, run days, sessions, messages | [plan-rules.md](plan-rules.md) |
 | 4 | Kcal of each day | [golden-cases.md](golden-cases.md): rules R1–R9, cases K1–K6 |
 | 5 | Safety checks | [Safety rules](#safety-rules-property-tested), below |
@@ -18,7 +18,7 @@ Target design, not built yet. Each rule is written in one file only; the others 
 | Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
 | Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
 | Km a week now, run days now, level | First weeks, peak, fewest weeks |
-| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 until the first test |
+| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 until the first test (From zero and Beginner only) |
 | Races: distance + date | Weeks, race blocks, races on the way |
 | Most run days, for Normal and for More km | Run days, Normal limit |
 | Race time (optional) | P7, P11–P13 |
@@ -108,7 +108,7 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | Deficit rounding | Nearest 10 (can pass a limit: 1,045.6 → 1,050) | Down to 10 (1,045.6 → 1,040); day kcal stay nearest 10, half away from zero |
 | Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
 | VDOT after time off | −0.4% a week after 28 days, at most 8% | Daniels: −0.3% a day without running after day 5, at most 20% |
-| Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after) |
+| Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after), up to VDOT 55 (P6) |
 | Training gain | From the start VDOT for the whole plan; 0.12 after week 32 | From the VDOT of each week; 0.22 stays (P5) |
 | Marathon time | Km don't count | Counts the peak km (P8) |
 | Time the plan trains for | The goal, at most 3% over the expected VDOT | Next round time, or the user's time up to 6% (P11, P12) |

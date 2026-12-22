@@ -7,7 +7,7 @@ Checked = the date someone read the page itself.
 |---|---|---|---|
 | P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |
 | P5: the gain slows down | Jack Daniels, ch. 2 + marathon plans (+1 VDOT every 6–8 weeks) | VDOT 45, 18 weeks: ours +2.0, his +2 | 2026-12-22 |
-| P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
+| The 55 of P6; P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | Search summary |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 6.7% slower (ours 7.1%) | Search summary |
 | BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | The bands only; our km limits are our own | Page not opened |

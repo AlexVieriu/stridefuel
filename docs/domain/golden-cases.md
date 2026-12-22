@@ -1,7 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: VDOT and race goals (V1–V10), kcal (K1–K6). Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft, ready for review**: VDOT and race goals (V1–V11), kcal (K1–K6). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
@@ -18,6 +18,7 @@ prototype: [README.md](README.md), "Where the engine differs".
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
 | | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
+| | Predicted VDOT (km factor P8 included) stops at **55**. Own test over 55: training counts, weight loss doesn't | ⚠ our estimate |
 | P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 | P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |
 | | Already over 75 km a week, or VDOT from a marathon: factor of the peak ÷ factor of the km now (no bonus for km already run) | |
@@ -43,6 +44,8 @@ Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
 | V5a | Ana 72 → 66 kg | 72 ÷ 66 | × **1.091** |
 | V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 72 ÷ 59.9 | × **1.202** |
 | V5c | Man 1.80 m, 150 → 120 kg | 150 ÷ 120 | × **1.250** |
+| V5d | Man 107 → 72 kg, 10 km in 45:00, marathon in 132 weeks | 45.3 × 107 ÷ 72 = 67.3, over 55: stops at **55** (P6) | **2:55:55** |
+| V11 | Man 75 kg, Advanced, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.8 × 1.06 (P8, peak 105 km) = 52.8 | **3:02:14** |
 
 | V3: VDOT → paces (min:s per km) | Easy | Threshold | Interval | Repetition | Predicted 10 km |
 |---|---|---|---|---|---|
@@ -193,5 +196,5 @@ Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
 | ⚠ | Question | Next step |
 |---|---|---|
 | 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
-| 2 | The exact numbers of P5, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
+| 2 | The exact numbers of P5, the 55 of P6, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
 | 3 | Eating less while losing weight may slow the training gain; no number found | Compare with real test results of users |
