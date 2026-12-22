@@ -1,6 +1,6 @@
 # Training plan rules
 
-How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P13.
+How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P14.
 Source: **D** = the idea or limit comes from Daniels · **O** = our own number (estimate).
 
 ## Two calculators
@@ -179,6 +179,7 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | The user enters | Answer |
 |---|---|
 | A target weight that isn't under the weight now, with a weight-loss pace | ⛔ type a lower target, or choose "Keep the weight" |
+| Intermediate under 30 km a week now, or Advanced under 50 | ⛔ choose Beginner (or Intermediate). The race time still counts, so the paces stay right (O) |
 | Beginner with more than 75 km a week now | ⛔ choose Intermediate, which needs a race or a test |
 | Km a week now ÷ run days now over 20 (100 km ÷ 3 days = 33 km a run) | ⛔ check the km or the run days (from 13 km a week) |
 | Last race faster than the world record for men or women ([sources.md](sources.md)) | ⛔ check the time |
@@ -197,7 +198,8 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Intermediate or Advanced without a race or test | ⛔ enter one, or choose Beginner: without it the app can't know the speed |
 | A plan that reaches 7 run days | ⚠ no rest day + when it starts |
 | A prediction that reaches the P6 limit | "The estimate stops at VDOT 55 (or your test + 3). Only your own test or race can show more." |
-| No race or test yet (From zero, Beginner) | Starts at VDOT 20 = 10 km in 1:28:54. No weight factor (P6) until the first race or test (O) |
+| No race or test yet (From zero, Beginner) | The speed the app estimates (P14) + "For a better prediction, run a 5 km race or test" |
+| … and the 5 km time typed later | The start (or that plan week, P10) uses the real time; everything after it is calculated again |
 | No race time | The realistic time + the next round time: the plan trains for that one (P11) |
 | Race time (P7, P12) | ✓ realistic or ⚠ ambitious: the plan trains for it, + the realistic time and the weeks needed |
 | Race time that is very hard | Strong ⚠ + what to change: More km, a later date or an easier time. Until then the plan trains as with no race time |
@@ -215,5 +217,5 @@ Examples:
 
 - Man, 178 cm, from zero, half in 12 weeks: "⛔ You need at least 23 weeks for a half. On your date you can run a 5 km."
 - The same man, target 60 kg: "⛔ BMI 18.9 is too low. Choose at least 64 kg." (20 × 1.78² = 63.4)
-- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 59:20. You need about 23 weeks. For now the plan trains for 58:59."
-  "To train for 55:00: 11 weeks or more, or an easier time: 56:30 or slower." (golden cases V6, V10: exactly 0.5 kg a week)
+- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 59:57. You need about 32 weeks. For now the plan trains for 58:59."
+  "To train for 55:00: 12 weeks or more, or an easier time: 57:10 or slower." (golden cases V6, V10: exactly 0.5 kg a week)

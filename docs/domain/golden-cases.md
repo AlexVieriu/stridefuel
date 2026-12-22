@@ -1,8 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: VDOT and race goals (V1–V11), kcal (K1–K6). Sources: [sources.md](sources.md). Rules that differ from the
-prototype: [README.md](README.md), "Where the engine differs".
+Status: **draft, ready for review**: VDOT and race goals (V1–V13), kcal (K1–K6). Sources: [sources.md](sources.md).
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
 
@@ -15,9 +14,8 @@ prototype: [README.md](README.md), "Where the engine differs".
 | | Interval under VDOT 31 = Threshold − 8 s per 400 m (− 1.2 s more for each VDOT point above 28) | |
 | | Repetition = Interval − 8 s per 400 m (− 7 from VDOT 48, − 6 from VDOT 50) | |
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
-| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
-| | × **body factor** = kg at BMI 22 ÷ kg before that week, at most 1. New VDOT = (VDOT + gain) × weight factor (P6) | ⚠ our estimate |
-| P6 | **Weight factor** = kg before ÷ kg after; no weight counts below BMI 22 (our limit). No race or test yet: factor 1 (our rule) | Daniels |
+| P5 | **Training gain** per week, on **L = the VDOT at BMI 22**: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − L) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
+| P6 | **Weight**: L = VDOT × kg ÷ kg at BMI 22. VDOT of a day = L × kg at BMI 22 ÷ **kg of that day**; no weight counts below BMI 22 | Daniels |
 | | Predicted VDOT (with P8) stops at the higher of **55** and own test + 3. Own test over 55: weight loss doesn't count | ⚠ our estimate |
 | P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 | P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |
@@ -28,12 +26,12 @@ prototype: [README.md](README.md), "Where the engine differs".
 | P12 | **Time picked**: the plan trains for it when P7 ≤ 1.06. Above: it trains for the P11 time, and the form says what to change | Our rule |
 | P13 | **Paces of a week**: P3 with VDOT of that week × (1 + (VDOT of the plan's time ÷ expected VDOT − 1) × week ÷ weeks to the race) | Our rule |
 | | Never under the VDOT of that week. The race pace grows the same way and ends exactly at the plan's time | |
+| P14 | **No race or test yet**: L = 56.363 + 1.921 × a − 0.381 × age − 0.754 × 22 + 10.987 (men) − 5.7 (safety margin) | [sources.md](sources.md) |
+| | **a** = 1 From zero, 3 Beginner. L stays in 20–33 From zero, 24–37 Beginner. The first race or test replaces it (P10) | ⚠ our estimate |
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
-## V1–V5: race result, paces, break, weight change
-
-Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
+## V1–V5: race result, paces, break, weight change (Ana = woman, 30 years, 165 cm, 72 kg, as in K1)
 
 | Case | Input | Calculation | Expected |
 |---|---|---|---|
@@ -44,37 +42,35 @@ Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
 | V5a | Ana 72 → 66 kg | 72 ÷ 66 | × **1.091** |
 | V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 72 ÷ 59.9 | × **1.202** |
 | V5c | Man 1.80 m, 150 → 120 kg | 150 ÷ 120 | × **1.250** |
-| V5d | Man 107 → 72 kg, 10 km in 45:00, marathon in 132 weeks | 45.3 × 107 ÷ 72 = 67.3, over 55: stops at **55** (P6) | **2:55:55** |
-| V11 | Man 75 kg, Advanced, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.5 × 1.06 (P8, peak 105 km) = 52.4 | **3:03:13** |
+| V5d | Man 107 → 72 kg, 50 km a week, 10 km in 45:00, marathon in 132 weeks | 45.3 × 107 ÷ 72 = 67.3, over 55: stops at **55** (P6) | **2:55:55** |
+| V11 | Man 75 kg, 178 cm, Advanced, 50 km a week, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.5 × 1.06 (P8, peak 105 km) = 52.4 | **3:03:13** |
 
 | V3: VDOT → paces (min:s per km) | Easy | Threshold | Interval | Repetition | Predicted 10 km |
 |---|---|---|---|---|---|
-| 20 (beginner) | 10:03–11:07 | 8:45 | 8:25 | 8:05 | 1:28:54 |
+| 20 | 10:03–11:07 | 8:45 | 8:25 | 8:05 | 1:28:54 |
 | 29.35 (Ana) | 7:33–8:24 | 6:31 | 6:07 | 5:47 | 1:05:00 |
 | 40 | 5:56–6:38 | 5:06 | 4:40 | 4:20 | 50:01 |
 | 60 (very fit) | 4:17–4:48 | 3:40 | 3:22 | 3:07 | 35:22 |
 
 ## V6 and V10: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
 
-Start VDOT 29.35. Weight: 0.5 kg a week less, from 72 to 66 kg.
-Week 1: (29.35 + 0.35 × (52 − 29.35) ÷ 32 × 59.9 ÷ 72) × 72 ÷ 71.5 = (29.35 + 0.206) × 1.007 = **29.76**. The same every week:
+Start VDOT 29.35. Weight: 0.5 kg a week less, from 72 to 66 kg (BMI 22 = 59.9 kg). L = 29.35 × 72 ÷ 59.9 = **35.28**.
+Week 1: L = 35.28 + 0.35 × (52 − 35.28) ÷ 32 = 35.46; VDOT = 35.46 × 59.9 ÷ 71.5 = **29.71**. The same every week:
 
-| Weeks | End weight | End VDOT | Goal ÷ end | V6: verdict | Realistic | V10: no time picked, trains for | V10: 55:00 picked, trains for |
-|---|---|---|---|---|---|---|---|
-| 8 | 68 kg | 32.71 | 1.094 | **Very hard** | 59:20 | **58:59** | **58:59** (1.094 is over 1.06) |
-| 12 | 66 kg | 34.44 | 1.039 | **Ambitious, but possible** | 56:48 | **55:59** | **55:00** |
-| 24 | 66 kg | 35.95 | 0.995 | **Realistic** | 54:46 | **53:59** | **55:00** |
+| Weeks | End weight | L | End VDOT | Goal ÷ end | V6: verdict | Realistic | V10: no time picked, trains for | V10: 55:00 picked, trains for |
+|---|---|---|---|---|---|---|---|---|
+| 8 | 68 kg | 36.69 | 32.32 | 1.107 | **Very hard** | 59:57 | **58:59** | **58:59** (1.107 is over 1.06) |
+| 12 | 66 kg | 37.35 | 33.89 | 1.056 | **Ambitious, but possible** | 57:35 | **56:59** | **55:00** |
+| 32 | 66 kg | 39.44 | 35.79 | 0.999 | **Realistic** | 54:58 | **53:59** | **55:00** |
 
-- **V6, weeks needed for "realistic"** = **23**: 35.85 ≥ 35.77 (22 weeks: 35.75).
-- **V10, what to change with 8 weeks:** **11 weeks** or more (35.77 ÷ 34.00 = 1.052; 10 weeks: 1.066), or an easier time:
-  32.71 × 1.06 = 34.67 → 56:29, rounded up to **56:30** (to 10 s for 5 and 10 km, to 1 min for longer races).
-- **V10, paces (P13)** for 55:00 in 12 weeks (35.77 ÷ 34.44 − 1 = 0.0388):
+- **V6, weeks needed for "realistic"** = **32**: 35.79 ≥ 35.77 (31 weeks: 35.72).
+- **V10, with 8 weeks:** **12 weeks** or more (1.056; 11: 1.068), or **57:10**: 32.315 × 1.06 = 34.25 → 57:04, up to 10 s (half, marathon: 1 min).
+- **V10, paces (P13)** for 55:00 in 12 weeks (35.77 ÷ 33.89 − 1 = 0.0555):
 
 | Week | VDOT of that week | × | VDOT for the paces | Easy | 10 km pace |
 |---|---|---|---|---|---|
-| 0 | 29.35 | 1 | 29.35 | 7:33–8:24 | **6:30** |
-| 6 | 31.86 | 1 + 0.0388 × 6 ÷ 12 = 1.019 | 32.47 | 6:59–7:47 | **5:58** |
-| 12 | 34.44 | 1.0388 | 35.77 | 6:28–7:14 | **5:30** |
+| 6 | 31.55 | 1 + 0.0555 × 6 ÷ 12 = 1.028 | 32.43 | 6:59–7:48 | **5:59** |
+| 12 | 33.89 | 1.0555 | 35.77 | 6:28–7:14 | **5:30** |
 
 ## V7: marathon, the km factor (P8)
 
@@ -88,19 +84,25 @@ A runner with VDOT 40 on race day, 20 km a week at sign-up:
 | 120 km or more | 1.09 | 43.60 | 3:33:49 |
 | 120 km, already 90 km a week at sign-up | 1.09 ÷ 1.03 = 1.058 | 42.33 | 3:39:08 |
 
-## V8: training really done (P9)
+## V8 and V9: the training gain (P9, P5)
 
-| Ana, VDOT 29.35, 16 weeks, stays at 72 kg, 10 km | 100% of the km done | 80% | 60% |
-|---|---|---|---|
-| End VDOT | 32.43 | 31.85 | 31.25 |
-| Time | 59:46 | 1:00:41 | 1:01:40 |
+- **V8**, Ana, 16 weeks, stays at 72 kg, 10 km: all km done 31.59 = **1:01:06** · 80% 31.17 = **1:01:48** · 60% 30.74 = **1:02:31**
+- **V9**, L = 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts. 18 weeks: (16 × 0.35 + 2 × 0.22) ÷ 3 = **+2.01**
+  (Daniels: +2) · 26 weeks: (16 × 0.35 + 10 × 0.22) ÷ 3 = **+2.60** (Daniels: +3)
 
-## V9: the smallest training gain (P5)
+## V12 and V13: no race or test yet (P14)
 
-VDOT 45, BMI 22 or lower: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
+| V12: speed now | From zero: L → VDOT → 5 km | Beginner: L → VDOT → 5 km |
+|---|---|---|
+| Man, 37, 177 cm, 107 kg | 32.89 → 21.18 → **40:45** | 36.73 → 23.66 → **37:17** |
+| Ana, 30, 165 cm, 72 kg | 24.57 → 20.44 → **41:55** | 28.41 → 23.63 → **37:19** |
+| Woman, 60, 160 cm, 65 kg (lowest L) | 20 → 17.33 → **47:42** | 24 → 20.80 → **41:21** |
+| Man, 25, 180 cm, 75 kg (highest L) | 33 → 31.36 → **29:34** | 37 → 35.16 → **26:52** |
 
-- 18 weeks: (16 × 0.35 + 2 × 0.22) ÷ 3 = **+2.01** (Daniels' marathon plan: +2)
-- 26 weeks: (16 × 0.35 + 10 × 0.22) ÷ 3 = **+2.60** (Daniels' marathon plan: +3)
+**V13**, the first man, 107 → 72 kg, half in weeks 42, 68 and 114, marathon in weeks 94 and 132, peak 90 km (✓):
+
+- **From zero:** 32.89 + 132 weeks of training = 45.51; × 68.9 ÷ 72 = 43.57; × 1.03 (P8) = 44.87 → **3:28:45**
+- **Beginner:** 36.73 → 47.90; × 68.9 ÷ 72 = 45.85; × 1.03 = 47.22 → **3:20:02**, the same from 13, 20, 30 or 40 km a week now
 
 ## Kcal rules, in the order the engine runs them
 
@@ -115,15 +117,15 @@ VDOT 45, BMI 22 or lower: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ 
 | | B fixed limit = **1,000** (women and men) | [sources.md](sources.md) |
 | | C = 32% of maintenance | ⚠ no source |
 | R6 | **Day kcal** = daily life + that day's run kcal − deficit | Engine |
-| R7 | **Run of 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | 90-min mark: sourced |
-| | move per day = deficit × m ÷ (7 − m) (m = days with a 90+ min run), but no day's deficit above min(B, C) | Engine |
+| R7 | **Longest run of the week, if 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | 90-min mark: sourced |
+| | move per day = deficit ÷ 6, but no day's deficit above min(B, C). Other runs of 90+ min keep the deficit | Engine |
 | R8 | **Floor** = the higher of 1,200 (women) / 1,500 (men) and BMR. Runs **last**, after every other step (R7, carb loading) | SF-16 |
 | | Floor ≥ maintenance → no deficit + message "Eating less isn't safe for you. This plan has no deficit." | |
 | | Cost: a slightly slower weight loss in some weeks; safety wins (plan §1.0). Race weeks count like any other week | |
 | R9 | **Rounding**: deficit **down** to 10 · day kcal to the nearest 10, half away from zero · BMR to 1 for the floor only | Engine |
 
 Calculations use exact values (BMR 1,440.25, not 1,440); only the results above are rounded.
-**Real deficit** = (maintenance × 7 − the week's shown kcal) ÷ 7: what the user really saves after the 90-min days and the floor.
+**Real deficit** = (maintenance × 7 − the week's shown kcal) ÷ 7: what the user really saves after R7 and the floor.
 
 ## The people in K1–K6
 
@@ -188,13 +190,10 @@ Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
 - **K4, why 745, not 1,000:** Sat has no deficit and nothing can move (1,000 a week); Mon + Fri rise from 1,640 to the floor
   (2 × 390 = 780 a week). 1,780 ÷ 7 ≈ 255 a day less.
 - **K5:** the formula gives 830 (rest) and 1,080 (run days), all under 1,200 → 1,200 every day.
-- **K6:** the user sees the R8 message. Rest days: 1,139.5 → 1,200 (the minimum protects nutrients).
-  Sat: 1,139.5 + 5 × 50 = 1,389.5 → 1,390. Week: 6 × 1,200 + 1,390 = 8,590; (8,590 − 1,175.2 × 7) ÷ 7 = 52 a day above maintenance.
+- **K6:** the user sees the R8 message. Rest days: 1,139.5 → 1,200. Sat: 1,139.5 + 5 × 50 → 1,390, so 52 a day above maintenance.
 
 ## Open points (they don't block the approval)
 
-| ⚠ | Question | Next step |
-|---|---|---|
-| 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
-| 2 | The exact numbers of P5, the 55 and + 3 of P6, P7, P8, P9 and the 1.06 of P12 are our estimates | Keep as parameters; mark "estimate" in the app |
-| 3 | Eating less while losing weight may slow the training gain; no number found | Compare with real test results of users |
+- ⚠ **Sources** for NEAT 1.3 (R2) and the 32% limit (R5 C): parked in plan §17; the numbers stay parameters.
+- ⚠ **Our estimates:** P5, the 55 and + 3 of P6, P7, P8, P9, the 1.06 of P12, **a** and the limits of P14. The app marks them "estimate".
+- ⚠ **Eating less** may slow the training gain; no number found. Compare with real test results of users.

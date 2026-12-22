@@ -8,6 +8,9 @@ Checked = the date someone read the page itself.
 | P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |
 | P5: the gain slows down | Jack Daniels, ch. 2 + marathon plans (+1 VDOT every 6–8 weeks) | VDOT 45, 18 weeks: ours +2.0, his +2 | 2026-12-22 |
 | The 55 and + 3 of P6; 75 km (Beginner) and 20 km a run in the form; P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
+| P14: the formula, activity 0–7 | Jackson 1990, read on [Topend Sports][jackson], not in the paper | From age, sex, BMI, activity | 2026-12-23 |
+| P14: the 5.7 safety margin | [Table of formulas][jackson-see]: its usual error | Only in a search summary: the page blocks reading | Not read |
+| P14: activity 1 and 3, limits 20–33 and 24–37; 30 and 50 km for the levels | Our rules. The scale gives 6 for 13 km a week; 3 is the careful choice | — | — |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | 2026-12-22 |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 7.6% slower at 5:30/km in training, 6.7% at 6:40 (ours 7.1%) | 2026-12-22 |
 | Fastest time accepted: M 12:35 · 26:11 · 56:51 · 1:59:30 | World records: 5 km · 10 km · half · marathon | [World Athletics][wa] | 2026-12-22 |
@@ -19,7 +22,7 @@ Checked = the date someone read the page itself.
 | R5 C, deficit limit: 32% of maintenance | None yet (prototype number) | — | — |
 | Deficit ⚠ at 1% a week; target weight ⛔ under BMI 20 | Our rule · prototype number | — | — |
 | R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
-| R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
+| R7: no deficit, only on the longest run | Our rule. On every 90+ min run, slow runners lost weight too slowly | Not in the paper | — |
 | R8, floor: 1,200 (F) / 1,500 (M) | [Harvard: calorie counting][harvard-count] (2024) | Not below 1,200 / 1,500 a day unsupervised (nutrients) | 2026-12-18 |
 | RED-S (phase 1) | [IOC 2023 consensus][ioc-reds] | Low energy availability harms health; no threshold in the abstract | 2026-12-22 (abstract) |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | 2026-12-22 |
@@ -29,6 +32,8 @@ AND = Academy of Nutrition and Dietetics · DC = Dietitians of Canada · ACSM = 
 [wa]: https://worldathletics.org/records/by-category/world-records
 [who]: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
 [mifflin]: https://pubmed.ncbi.nlm.nih.gov/2305711/
+[jackson]: https://www.topendsports.com/testing/tests/non-exercise.htm
+[jackson-see]: https://pmc.ncbi.nlm.nih.gov/articles/PMC7428991/table/jah35165-tbl-0001
 [vickers]: https://link.springer.com/article/10.1186/s13102-016-0052-y
 [tanda]: https://doi.org/10.4100/jhse.2011.63.05
 [harvard-count]: https://www.health.harvard.edu/staying-healthy/calorie-counting-made-easy "Apr 3, 2024; reviewed by Howard E. LeWine, MD"

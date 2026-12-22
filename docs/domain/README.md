@@ -5,7 +5,7 @@ Target design, not built yet. Each rule is written in one file only; the others 
 | # | Step | Where |
 |---|---|---|
 | 1 | What the user enters | [Inputs](#inputs), below |
-| 2 | Fitness → race time, paces | [golden-cases.md](golden-cases.md): rules P1–P13, cases V1–V11 |
+| 2 | Fitness → race time, paces | [golden-cases.md](golden-cases.md): rules P1–P14, cases V1–V13 |
 | 3 | Weekly km, run days, sessions, messages | [plan-rules.md](plan-rules.md) |
 | 4 | Kcal of each day | [golden-cases.md](golden-cases.md): rules R1–R9, cases K1–K6 |
 | 5 | Safety checks | [Safety rules](#safety-rules-property-tested), below |
@@ -15,10 +15,10 @@ Target design, not built yet. Each rule is written in one file only; the others 
 
 | The user enters | Used for |
 |---|---|
-| Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
+| Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight (P6), first speed without a race (P14) |
 | Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
 | Km a week now, run days now, level | First weeks, peak, fewest weeks |
-| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 (10 km in 1:28:54), no weight factor (P6) until the first test |
+| Last race or test: distance + time | VDOT (P1). None yet: an estimate (P14); the app recommends a 5 km race or test |
 | Races: distance + date | Weeks, race blocks, races on the way |
 | Most run days, for Normal and for More km | Run days, Normal limit |
 | Race time (optional) | P7, P11–P13 |
@@ -104,12 +104,13 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | Day kcal | Base ± fixed offsets: training +150, rest −200, long run +300 | Daily life + that day's own run (km × kg) − deficit |
 | Deficit limit B | 850 (women) / 1,100 (men) | 1,000 for everyone; sex counts through the floor and the 32% limit |
 | Program form: deficit too high | ⚠ from 500 / 700 kcal a day, blocks above limit B | ⚠ at the fast pace (1% a week), blocks above limit B |
-| Moving a 90-min day's deficit | Capped at 1,100 − deficit (men's limit, also for women) | Capped so no day passes min(1,000, 32% of maintenance) |
+| Days without a deficit | Every run of 90+ min | Only the longest run of the week, if 90+ min (R7) |
+| Moving that day's deficit | Capped at 1,100 − deficit (men's limit, also for women) | Capped so no day passes min(1,000, 32% of maintenance) |
 | Deficit rounding | Nearest 10 (can pass a limit: 1,045.6 → 1,050) | Down to 10 (1,045.6 → 1,040); day kcal stay nearest 10, half away from zero |
 | Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
 | VDOT after time off | −0.4% a week after 28 days, at most 8% | Daniels: −0.3% a day without running after day 5, at most 20% |
 | Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after), up to the P6 limit |
-| Training gain | From the start VDOT for the whole plan; 0.12 after week 32 | From the VDOT of each week; 0.22 stays (P5) |
+| Training gain | From the start VDOT for the whole plan; 0.12 after week 32 | From the VDOT at BMI 22, the same for every weight; 0.22 stays (P5) |
 | Marathon time | Km don't count | Counts the peak km (P8) |
 | Time the plan trains for | The goal, at most 3% over the expected VDOT | Next round time, or the user's time up to 6% (P11, P12) |
 | Weekly km | One calculator, up to 53 weeks | ✓ Normal / ⚠ More km / ⛔, up to 3 years: [plan-rules.md](plan-rules.md) |
