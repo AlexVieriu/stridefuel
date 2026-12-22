@@ -16,10 +16,11 @@ Pain or 2 missed weeks → back to Normal.
 ## Weeks: race block + preparation
 
 - **Race block:** 12 weeks (10 km, 16 km, half) or 16 (marathon), counted back from the race. Shorter: 10 km 4–11 weeks = ⚠, under 4 = ⛔;
-  16 km and half under 12 = ⛔; marathon under 16 = ⛔.
+  16 km and half under 12 = ⛔; marathon under 16 = ⛔. 5 km: from 4 weeks = ✓, under 4 = ⛔.
 - **Preparation** = the weeks before the block, never longer than the block. More time → the app adds a race or a test on the way:
   a half before a marathon, a 10 km before a half or 16 km, a 5 km test before a 10 km.
 - **From zero, or under 13 km a week:** 8 run/walk weeks first (minutes, 3 days a week), on top of the preparation.
+  Fewest weeks: 5 km 12 (8 + 4) · half 23 (at 20 weeks the peak is only 25 km, under the smallest peak of 30) · marathon 54.
 
 ## Peak week (the most km in one week)
 
@@ -55,6 +56,30 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Km a week now | 0, or under 13 | 13 | 20 | 30 | 39 or more |
 |---|---|---|---|---|---|
 | Weeks | 54 (8 run/walk + 46) | 46 | 34 | 23 | 16 |
+
+## What the program form says
+
+Every ⛔ and ⚠ says why and what is possible instead.
+
+| The user enters | Answer |
+|---|---|
+| Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
+| Target weight under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |
+| Target weight at BMI 20–22 | ⚠ below BMI 22, losing weight no longer raises the VDOT |
+| Weight loss that needs a deficit over 1,000 kcal a day | ⛔ + a later date, a higher target weight or a slower pace |
+| Target weight not reached by race day | ⚠ + the kg they will really reach |
+| Race time: goal check P7 | ✓ realistic · ⚠ ambitious · strong ⚠ very hard, with the realistic time + the weeks needed. Never ⛔ |
+| Race time that needs a VDOT over 55 | ⛔ until: a test or race in the last 6 weeks + a medical check in the last 12 months |
+
+- **Why a fast race time is not blocked:** training paces come from the fitness now, not from the goal.
+- **Weeks needed** = the first number of weeks where goal VDOT ÷ expected VDOT is ≤ 1.
+- **Source:** the prototype's form, except the fewest weeks (O).
+
+Examples:
+
+- Man, 178 cm, from zero, half in 12 weeks: "⛔ You need at least 23 weeks for a half. On your date you can run a 5 km."
+- The same man, target 60 kg: "⛔ BMI 18.9 is too low. Choose at least 64 kg." (20 × 1.78² = 63.4)
+- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:38. For 55:00 you need about 14 weeks." (golden case V6)
 
 ## From week to week
 

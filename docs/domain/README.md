@@ -59,7 +59,7 @@ StrideFuel.Engine/
 |---|---|
 | Screening | PAR-Q+ at sign-up; 18+ only |
 | Calorie floor | Checked last on every day's kcal: see [Calorie floor](#calorie-floor) |
-| Weight goals | No goal below a healthy BMI; no deficit if underweight |
+| Weight goals | ⛔ target under BMI 20, ⚠ 20–22 ([plan-rules.md](plan-rules.md)); no deficit if underweight |
 | Km by BMI | Under 18.5, 30+, 40+: see [plan-rules.md](plan-rules.md) |
 | RED-S | Low energy availability → block deficit + warn |
 | Load spikes | Weekly growth cap ([plan-rules.md](plan-rules.md)); ACWR warning from V1.1 |

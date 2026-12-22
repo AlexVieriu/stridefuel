@@ -111,7 +111,7 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17–32) · +0.12 (33+), × (52 − VDOT) ÷ 32, kept in 0.25–1 | ⚠ our estimate |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
-| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard + realistic time | ⚠ our estimate |
+| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard + realistic time + weeks needed | ⚠ our estimate |
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
@@ -150,6 +150,8 @@ Start VDOT 29.35. End VDOT = (29.35 + training gain) × weight factor. End weigh
 | 8 | +1.98 | 68 kg | 33.17 | 1.078 | **Very hard**, realistic ~58:38 |
 | 12 | +2.97 | 66 kg | 35.26 | 1.015 | **Ambitious, but possible** |
 | 20 | +4.59 | 66 kg | 37.02 | 0.966 | **Realistic** |
+
+Weeks needed for "realistic" = **14**: (29.35 + 3.47) × 72 ÷ 66 = 35.80 ≥ 35.77 (13 weeks: 35.53).
 
 ## Open (before this file leaves draft)
 
