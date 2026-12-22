@@ -1,6 +1,7 @@
 # Domain rules
 
-Target design, not built yet. Golden cases (known inputs → expected results): [golden-cases.md](golden-cases.md).
+Target design, not built yet. Weekly km, races and limits: [plan-rules.md](plan-rules.md). Golden cases (known inputs → expected
+results): [golden-cases.md](golden-cases.md).
 
 ## Engine
 
@@ -14,20 +15,19 @@ StrideFuel.Engine/
 │     PacePredictor (Daniels / Gilbert, as in the prototype)
 │
 ├─ Zones/
-│     HeartRateZones (LTHR / HRmax)
 │     PaceZones (VDOT)
 │     later: PowerZones (FTP), SwimCss
 │
 ├─ Planning/
-│     PlanGenerator
-│     Periodization (base → build → peak → taper)
+│     PlanGenerator (✓ Normal | ⚠ More km | ⛔)
+│     Periodization (preparation → race block → taper)
 │     SessionLibrary
 │     IntensityDistribution (80/20)
 │     GoalFeasibility
 │     Adaptation (missed / extra / illness)
 │
 ├─ Load/
-│     SessionLoad (session-RPE = minutes × RPE; TRIMP when heart rate exists)
+│     SessionLoad (session-RPE = minutes × RPE)
 │     FitnessFatigueForm (CTL / ATL / TSB, V1.1)
 │     AcuteChronicRatio (warning only, V1.1)
 │
@@ -48,8 +48,8 @@ StrideFuel.Engine/
 |---|---|---|
 | Assessment | Walk/run test | Race result → VDOT |
 | Plan | Walk-run, deloads | Periodization, intervals, tempo, MP long runs |
-| Zones | Easy / moderate / hard | HR, pace, power |
-| Load | Weekly volume cap, session-RPE | Prototype rules in V1; CTL / ATL / TSB chart from V1.1 (info only) |
+| Zones | Run/walk: minutes + talk test, then pace | Pace |
+| Load | Weekly volume cap, session-RPE | Same rules in V1; CTL / ATL / TSB chart from V1.1 (info only) |
 | Nutrition | Weight-loss mode | Performance / maintenance mode |
 | Fueling | Water + a little carbohydrate | 60–90 g carbs/h, carb loading, sodium |
 
@@ -58,10 +58,11 @@ StrideFuel.Engine/
 | Rule | Implementation |
 |---|---|
 | Screening | PAR-Q+ at sign-up; 18+ only |
-| Calorie floor | Never below the higher of 1,200 kcal (women) / 1,500 (men) and BMR, checked last (see [Calorie floor](#calorie-floor)) |
+| Calorie floor | Checked last on every day's kcal: see [Calorie floor](#calorie-floor) |
 | Weight goals | No goal below a healthy BMI; no deficit if underweight |
+| Km by BMI | Under 18.5, 30+, 40+: see [plan-rules.md](plan-rules.md) |
 | RED-S | Low energy availability → block deficit + warn |
-| Load spikes | Cap weekly increase (V1: max +12% vs the last 3 weeks); ACWR warning from V1.1 |
+| Load spikes | Weekly growth cap ([plan-rules.md](plan-rules.md)); ACWR warning from V1.1 |
 | Injury | Pain check-in → triage → reduce / pause plan |
 | Disclaimer | Wellness app, not medical advice |
 
@@ -88,3 +89,7 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | Program form: deficit too high | Blocks a pace above 850 / 1,100 kcal a day | Blocks a pace above 1,000 kcal a day |
 | Moving a 90-min day's deficit | Capped at 1,100 − deficit (men's limit, also for women) | Capped so no day passes min(1,000, 32% of maintenance) |
 | Deficit rounding | Nearest 10 (can pass a limit: 1,045.6 → 1,050) | Down to 10 (1,045.6 → 1,040); day kcal stay nearest 10, half away from zero |
+| Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
+| VDOT after time off | −0.4% a week after 28 days, at most 8% | Daniels: −0.3% a day without running after day 5, at most 20% |
+| Weight change | 65% of the weight ratio | Daniels: 100% (VDOT × kg before ÷ kg after) |
+| Weekly km | One calculator, up to 53 weeks | ✓ Normal / ⚠ More km / ⛔, up to 3 years: [plan-rules.md](plan-rules.md) |

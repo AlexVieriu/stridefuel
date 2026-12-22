@@ -10,6 +10,7 @@ Every number the engine uses for health or safety names its source here. Checked
 | Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
 | R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
 | R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
+| P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |
 | NEAT 1.3 (R2, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
 | RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Defines energy availability; threshold not checked | Exists |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary |
