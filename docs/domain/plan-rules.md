@@ -66,14 +66,16 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
 | Target weight under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |
 | Target weight at BMI 20–22 | ⚠ below BMI 22, losing weight no longer raises the VDOT |
-| Weight loss that needs a deficit over 1,000 kcal a day | ⛔ + a later date, a higher target weight or a slower pace |
+| Weight loss at the fast pace (1% a week) | ⚠ hard to keep: more hunger, worse sleep and training. 0.5% and 0.75% = ✓ |
+| Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a later date, a higher target weight or a slower pace |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
 | Race time: goal check P7 | ✓ realistic · ⚠ ambitious · strong ⚠ very hard, with the realistic time + the weeks needed. Never ⛔ |
 | Race time that needs a VDOT over 55 | ⛔ until: a test or race in the last 6 weeks + a medical check in the last 12 months |
 
 - **Why a fast race time is not blocked:** training paces come from the fitness now, not from the goal.
 - **Weeks needed** = the first number of weeks where goal VDOT ÷ expected VDOT is ≤ 1.
-- **Source:** the prototype's form, except the fewest weeks (O).
+- **Why the pace, not a fixed number of kcal:** 700 kcal a day is 1.27% a week for 50 kg, but only 0.55% for 115 kg.
+- **Source:** the prototype's form, except the fewest weeks and the ⚠ at the fast pace (O).
 
 Examples:
 
@@ -121,6 +123,7 @@ comes from the goal race.
 | BMI | What the engine does |
 |---|---|
 | Under 18.5 | Km stay as now, More km closed, message: see a doctor or dietitian first |
+| Under 18.5 and under 13 km a week | Doctor's or dietitian's OK first, then run/walk, at most 13 km a week; only a 5 km until BMI 18.5 |
 | 30 or more, at the start of a race block | More km closed |
 | 40 or more | Doctor's OK first, then the run/walk weeks |
 

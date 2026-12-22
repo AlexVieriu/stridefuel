@@ -86,7 +86,7 @@ The golden cases follow the engine rules. Without this list, a test whose number
 | NEAT (daily life factor) | 1.3 in weeks 1–12, then 1.35 | 1.3 for everyone, no switch (source still open, plan §17) |
 | Day kcal | Base ± fixed offsets: training +150, rest −200, long run +300 | Daily life + that day's own run (km × kg) − deficit |
 | Deficit limit B | 850 (women) / 1,100 (men) | 1,000 for everyone; sex counts through the floor and the 32% limit |
-| Program form: deficit too high | Blocks a pace above 850 / 1,100 kcal a day | Blocks a pace above 1,000 kcal a day |
+| Program form: deficit too high | ⚠ from 500 / 700 kcal a day, blocks above 850 / 1,100 | ⚠ at the fast pace (1% a week), blocks above 1,000 kcal a day |
 | Moving a 90-min day's deficit | Capped at 1,100 − deficit (men's limit, also for women) | Capped so no day passes min(1,000, 32% of maintenance) |
 | Deficit rounding | Nearest 10 (can pass a limit: 1,045.6 → 1,050) | Down to 10 (1,045.6 → 1,040); day kcal stay nearest 10, half away from zero |
 | Training paces | Easy 62–70%, Interval 97.5%, Repetition 106% of VDOT | Daniels: Easy 63.2–72.8%, Interval 98%, Repetition from Interval (P3) |
