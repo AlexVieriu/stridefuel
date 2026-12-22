@@ -98,7 +98,11 @@ The formula gives 830 (rest) and 1,080 (run days), all under 1,200 → **1,200 e
 ## K6: floor above maintenance → no deficit
 
 BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floor 1,200 ≥ maintenance 1,175 → **no deficit**, and the message
-"Eating less isn't safe for you. Kcal stay steady." · **1,200 every day**: 25 above maintenance, because the minimum protects nutrients.
+"Eating less isn't safe for you. This plan has no deficit."
+
+- 6 rest days: 1,139.5, under the floor → **1,200** (the minimum protects nutrients).
+- Sat 5 km: 1,139.5 + 5 × 50 = 1,389.5 → **1,390**.
+- Week: 6 × 1,200 + 1,390 = **8,590** = **52 a day above maintenance**: (8,590 − 1,175.2 × 7) ÷ 7.
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
 

@@ -92,7 +92,7 @@ It runs **last**, on each day's final number, after every other step (long-run m
 
 Worked numbers: [golden-cases.md](golden-cases.md) K1, K2 (Ana's rest days → 1,440), K5 (the 1,200 minimum), K6 (floor above maintenance).
 
-- **Floor at or above maintenance** (kcal that keep the weight): no deficit + the message "Eating less isn't safe for you. Kcal stay steady."
+- **Floor at or above maintenance** (kcal that keep the weight): no deficit + the message "Eating less isn't safe for you. This plan has no deficit."
 - **Cost:** a slightly slower weight loss in some weeks; safety wins (plan §1.0).
 
 ## Where the engine differs from the prototype (`ComeBack-430-RO.html`)
