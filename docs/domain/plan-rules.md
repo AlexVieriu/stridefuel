@@ -39,9 +39,10 @@ Pain or 2 missed weeks → back to Normal.
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
 | Normal limit | the table below × most run days picked (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
 | From zero, up to 10 km | at most 28 km (longer races: the Normal limit) | O |
-| Level | From zero (run/walk) = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the app) | O |
+| Level | From zero (run/walk) = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the plan) | O |
+| Level for the limit | The level when the race block starts, also with only one race. Km counted before the app adds a race | O |
 | Already above the table | Normal keeps the km now | O |
-| More km limit | Normal × 1.2; after 2,000 km in the app: last peak × 1.4 (under 60 km) or × 1.3 | O |
+| More km limit | Normal × 1.2. After 2,000 km in the app: the higher of that and last peak × 1.4 (under 60 km) or × 1.3 | O |
 
 | Race | Normal limit: Beginner / Intermediate / Advanced | More km, never above | ⛔ if the Normal peak is under |
 |---|---|---|---|
