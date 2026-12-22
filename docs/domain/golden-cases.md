@@ -43,7 +43,7 @@ Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces
 | V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 72 ÷ 59.9 | × **1.202** |
 | V5c | Man 1.80 m, 150 → 120 kg | 150 ÷ 120 | × **1.250** |
 | V5d | Man 107 → 72 kg, 50 km a week, 10 km in 45:00, marathon in 132 weeks | 45.3 × 107 ÷ 72 = 67.3, over 55: stops at **55** (P6) | **2:55:55** |
-| V11 | Man 75 kg, 178 cm, Advanced, 50 km a week, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.5 × 1.06 (P8, peak 105 km) = 52.4 | **3:03:13** |
+| V11 | Man 75 kg, 178 cm, Advanced, 50 km a week, 6 days, 10 km in 45:00, marathon week 52 | VDOT 45.3 → 49.5 × 1.06 (P8, peak 105 km) = 52.4 | **3:03:13** |
 
 | V3: VDOT → paces (min:s per km) | Easy | Threshold | Interval | Repetition | Predicted 10 km |
 |---|---|---|---|---|---|
@@ -99,10 +99,10 @@ A runner with VDOT 40 on race day, 20 km a week at sign-up:
 | Woman, 60, 160 cm, 65 kg (lowest L) | 20 → 17.33 → **47:42** | 24 → 20.80 → **41:21** |
 | Man, 25, 180 cm, 75 kg (highest L) | 33 → 31.36 → **29:34** | 37 → 35.16 → **26:52** |
 
-**V13**, the first man, 107 → 72 kg, half in weeks 42, 68 and 114, marathon in weeks 94 and 132, peak 90 km (✓):
+**V13**, the first man, 107 → 72 kg, at most 5 run days, half in weeks 42, 68 and 114, marathon in weeks 94 and 132 (✓):
 
-- **From zero:** 32.89 + 132 weeks of training = 45.51; × 68.9 ÷ 72 = 43.57; × 1.03 (P8) = 44.87 → **3:28:45**
-- **Beginner:** 36.73 → 47.90; × 68.9 ÷ 72 = 45.85; × 1.03 = 47.22 → **3:20:02**, the same from 13, 20, 30 or 40 km a week now
+- **From zero**, peak 86 km: 32.89 + 132 weeks of training = 45.51; × 68.9 ÷ 72 = 43.57; × 1.022 (P8) = 44.52 → **3:30:07**
+- **Beginner**, peak 89.5 km: 36.73 → 47.90; × 68.9 ÷ 72 = 45.85; × 1.029 = 47.18 → **3:20:12**, the same from 13, 20, 30 or 40 km a week now
 
 ## Kcal rules, in the order the engine runs them
 

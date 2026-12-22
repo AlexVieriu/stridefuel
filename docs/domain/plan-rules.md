@@ -85,6 +85,10 @@ The user picks the **most** run days (3–7). The km of the week decide how many
 |---|---|---|---|---|---|
 | Run days | 3 | 4 | 5 | 6 | 7 |
 
+- **Minutes of a normal run (O):** at most 90 in Normal, 120 in More km (up to half a km more, from rounding). Not for the long run.
+  1. Over it → one more run day, up to the days picked: one new day at a time, 3 weeks apart. It stays until the race.
+  2. Still over it → fewer km that week, but never under the km a week now. A hard session gets fewer repeats.
+  3. Example: woman, 70, 100 → 76 kg, marathon in week 54: 5 days = 59.5 km (before this rule: 78 km, runs up to 153 min), 7 days = 78 km.
 - **From zero:** at most 4 days until the Normal plan adds up to 1,000 km (races included). After that week, up to the days picked.
   - A plan that stays under 1,000 km: 5, 6 and 7 can't be picked, and the form says why.
   - The peak limit × 0.7 (4 days) goes away only if the 1,000 km come before the race block starts.
@@ -93,7 +97,7 @@ The user picks the **most** run days (3–7). The km of the week decide how many
   Under 20 km a week the plan uses at most 4, and the form says why: 13 km ÷ 5 = 2.6 km a run is too short.
 - **With experience (O):** 6 or 7 picked → from week 130 of the plan, one more day every 4 weeks, up to the days picked.
   Same in Normal and More km. The weekly km don't change; the runs still average 4 km or more. Extra days = easy runs.
-  Example: from zero, 7 picked, marathon in week 156: Normal has 4 days, then 5 (week 130), 6 (134) and 7 (138).
+  Example: 7 picked, marathon in week 156: a plan with 4 days gets 5 (week 130), 6 (134) and 7 (138).
 - **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
   only 1.6 km for each weekly run.
 - **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
@@ -187,7 +191,10 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | BMI over 45 (160 cm: 115.2 kg · 177 cm: 140.9 · 190 cm: 162.4) | ⛔ + the highest kg for this height. A doctor's OK doesn't open it (O) |
 | BMI under 16 (177 cm: 50.2 kg) | ⛔ see a doctor first (O) |
 | From zero, or under 13 km a week: can't walk 45 minutes without stopping | ⛔ walk first, then the run/walk weeks (O) |
-| A normal run (not the long run) over 120 min | ⚠ more run days make it shorter, or it is a lot for this pace |
+| The minutes of a normal run keep the peak lower | ⚠ the peak + change: more run days (and their km), or a later race |
+| Normal runs over the minutes because of the km a week now | ⚠ change: more run days |
+| More run days picked than Normal uses | "✓ uses 5 of your 7 days: its km don't need more. Change: nothing." |
+| More km closed by the BMI | The weight on the day the race weeks start, the limit in kg, and the first race date that opens it |
 | Weeks since the race before, without its recovery weeks: fewer than the race block | ⚠ "only 8 weeks" · ⛔ when none are left |
 | Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
 | Losing weight to a target under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |

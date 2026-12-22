@@ -11,6 +11,7 @@ Checked = the date someone read the page itself.
 | P14: the formula, activity 0–7 | Jackson 1990, read on [Topend Sports][jackson], not in the paper | From age, sex, BMI, activity | 2026-12-23 |
 | P14: the 5.7 safety margin | [Table of formulas][jackson-see]: its usual error | Only in a search summary: the page blocks reading | Not read |
 | P14: activity 1 and 3, limits 20–33 and 24–37; 30 and 50 km for the levels | Our rules. The scale gives 6 for 13 km a week; 3 is the careful choice | — | — |
+| Normal runs: at most 90 min, More km 120 | Our rule: without it, slow runners got five runs of 2 hours or more a week | — | — |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | 2026-12-22 |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 7.6% slower at 5:30/km in training, 6.7% at 6:40 (ours 7.1%) | 2026-12-22 |
 | Fastest time accepted: M 12:35 · 26:11 · 56:51 · 1:59:30 | World records: 5 km · 10 km · half · marathon | [World Athletics][wa] | 2026-12-22 |
