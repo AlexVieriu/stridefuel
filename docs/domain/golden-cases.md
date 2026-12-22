@@ -16,7 +16,7 @@ prototype: [README.md](README.md), "Where the engine differs".
 | | Repetition = Interval − 8 s per 400 m (− 7 from VDOT 48, − 6 from VDOT 50) | |
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
-| | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
+| | × **body factor** = kg at BMI 22 ÷ kg before that week, at most 1. New VDOT = (VDOT + gain) × weight factor (P6) | ⚠ our estimate |
 | P6 | **Weight factor** = kg before ÷ kg after; no weight counts below BMI 22 (our limit). No race or test yet: factor 1 (our rule) | Daniels |
 | | Predicted VDOT (with P8) stops at the higher of **55** and own test + 3. Own test over 55: weight loss doesn't count | ⚠ our estimate |
 | P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
@@ -45,7 +45,7 @@ Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
 | V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 72 ÷ 59.9 | × **1.202** |
 | V5c | Man 1.80 m, 150 → 120 kg | 150 ÷ 120 | × **1.250** |
 | V5d | Man 107 → 72 kg, 10 km in 45:00, marathon in 132 weeks | 45.3 × 107 ÷ 72 = 67.3, over 55: stops at **55** (P6) | **2:55:55** |
-| V11 | Man 75 kg, Advanced, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.8 × 1.06 (P8, peak 105 km) = 52.8 | **3:02:14** |
+| V11 | Man 75 kg, Advanced, 10 km in 45:00, marathon in 52 weeks | VDOT 45.3 → 49.5 × 1.06 (P8, peak 105 km) = 52.4 | **3:03:13** |
 
 | V3: VDOT → paces (min:s per km) | Easy | Threshold | Interval | Repetition | Predicted 10 km |
 |---|---|---|---|---|---|
@@ -57,24 +57,24 @@ Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
 ## V6 and V10: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
 
 Start VDOT 29.35. Weight: 0.5 kg a week less, from 72 to 66 kg.
-Week 1: (29.35 + 0.35 × (52 − 29.35) ÷ 32) × 72 ÷ 71.5 = (29.35 + 0.248) × 1.007 = **29.80**. The same step every week:
+Week 1: (29.35 + 0.35 × (52 − 29.35) ÷ 32 × 59.9 ÷ 72) × 72 ÷ 71.5 = (29.35 + 0.206) × 1.007 = **29.76**. The same every week:
 
 | Weeks | End weight | End VDOT | Goal ÷ end | V6: verdict | Realistic | V10: no time picked, trains for | V10: 55:00 picked, trains for |
 |---|---|---|---|---|---|---|---|
-| 8 | 68 kg | 32.98 | 1.085 | **Very hard** | 58:55 | **57:59** | **57:59** (1.085 is over 1.06) |
-| 12 | 66 kg | 34.80 | 1.028 | **Ambitious, but possible** | 56:19 | **55:59** | **55:00** |
-| 20 | 66 kg | 35.99 | 0.994 | **Realistic** | 54:44 | **53:59** | **55:00** |
+| 8 | 68 kg | 32.71 | 1.094 | **Very hard** | 59:20 | **58:59** | **58:59** (1.094 is over 1.06) |
+| 12 | 66 kg | 34.44 | 1.039 | **Ambitious, but possible** | 56:48 | **55:59** | **55:00** |
+| 24 | 66 kg | 35.95 | 0.995 | **Realistic** | 54:46 | **53:59** | **55:00** |
 
-- **V6, weeks needed for "realistic"** = **19**: 35.87 ≥ 35.77 (18 weeks: 35.76).
-- **V10, what to change with 8 weeks:** **10 weeks** or more (35.77 ÷ 33.89 = 1.056; 9 weeks: 1.070), or an easier time:
-  32.98 × 1.06 = 34.96 → 56:05, rounded up to **56:10** (to 10 s for 5 and 10 km, to 1 min for longer races).
-- **V10, paces (P13)** for 55:00 in 12 weeks (35.77 ÷ 34.80 − 1 = 0.0281):
+- **V6, weeks needed for "realistic"** = **23**: 35.85 ≥ 35.77 (22 weeks: 35.75).
+- **V10, what to change with 8 weeks:** **11 weeks** or more (35.77 ÷ 34.00 = 1.052; 10 weeks: 1.066), or an easier time:
+  32.71 × 1.06 = 34.67 → 56:29, rounded up to **56:30** (to 10 s for 5 and 10 km, to 1 min for longer races).
+- **V10, paces (P13)** for 55:00 in 12 weeks (35.77 ÷ 34.44 − 1 = 0.0388):
 
 | Week | VDOT of that week | × | VDOT for the paces | Easy | 10 km pace |
 |---|---|---|---|---|---|
 | 0 | 29.35 | 1 | 29.35 | 7:33–8:24 | **6:30** |
-| 6 | 32.07 | 1 + 0.0281 × 6 ÷ 12 = 1.014 | 32.52 | 6:58–7:47 | **5:58** |
-| 12 | 34.80 | 1.0281 | 35.77 | 6:28–7:14 | **5:30** |
+| 6 | 31.86 | 1 + 0.0388 × 6 ÷ 12 = 1.019 | 32.47 | 6:59–7:47 | **5:58** |
+| 12 | 34.44 | 1.0388 | 35.77 | 6:28–7:14 | **5:30** |
 
 ## V7: marathon, the km factor (P8)
 
@@ -90,14 +90,14 @@ A runner with VDOT 40 on race day, 20 km a week at sign-up:
 
 ## V8: training really done (P9)
 
-| VDOT 29.35, 16 weeks, weight stays the same, 10 km | 100% of the km done | 80% | 60% |
+| Ana, VDOT 29.35, 16 weeks, stays at 72 kg, 10 km | 100% of the km done | 80% | 60% |
 |---|---|---|---|
-| End VDOT | 33.00 | 32.32 | 31.61 |
-| Time | 58:53 | 59:56 | 1:01:04 |
+| End VDOT | 32.43 | 31.85 | 31.25 |
+| Time | 59:46 | 1:00:41 | 1:01:40 |
 
 ## V9: the smallest training gain (P5)
 
-VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
+VDOT 45, BMI 22 or lower: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
 
 - 18 weeks: (16 × 0.35 + 2 × 0.22) ÷ 3 = **+2.01** (Daniels' marathon plan: +2)
 - 26 weeks: (16 × 0.35 + 10 × 0.22) ÷ 3 = **+2.60** (Daniels' marathon plan: +3)

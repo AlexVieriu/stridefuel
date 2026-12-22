@@ -18,7 +18,7 @@ Target design, not built yet. Each rule is written in one file only; the others 
 | Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
 | Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
 | Km a week now, run days now, level | First weeks, peak, fewest weeks |
-| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 (10 km in 1:28:54), weight loss doesn't count until the first test |
+| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 (10 km in 1:28:54), no weight factor (P6) until the first test |
 | Races: distance + date | Weeks, race blocks, races on the way |
 | Most run days, for Normal and for More km | Run days, Normal limit |
 | Race time (optional) | P7, P11–P13 |
