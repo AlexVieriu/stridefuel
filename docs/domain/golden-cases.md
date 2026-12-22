@@ -69,40 +69,27 @@ Real deficit: (2,129.5 × 7 − 11,240) ÷ 7 = **524 a day**. The floor adds 160
 
 Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
 
-## K3: Maria, deficit capped by C
+## K3–K6: what limits the deficit
 
-BMR 1,651.5 → floor **1,652** · daily life 2,147.0 · maintenance 2,689.8 · min(A 1,045.0 · B 1,000 · C 860.7) → deficit **860**.
-Move: 860 ÷ 6 = 143, but C leaves 860.7 − 860 → **1** a day.
+| Case | BMR → floor | Daily life | Maintenance | A · B · C → deficit | Move per day |
+|---|---|---|---|---|---|
+| K3 Maria: C decides | 1,651.5 → **1,652** | 2,147.0 | 2,689.8 | 1,045.0 · 1,000 · 860.7 → **860** | 860 ÷ 6 = 143, but C leaves 860.7 − 860 → **1** |
+| K4 Ion: B decides | 2,030 → **2,030** | 2,639.0 | 3,267.6 | 1,210.0 · 1,000 · 1,045.6 → **1,000** | 0: already equals min(B, C) = 1,000 |
+| K5: the 1,200 minimum decides | 951.5 → **1,200** | 1,237.0 | 1,308.4 | 412.5 · 1,000 · 418.7 → **410** | – |
+| K6: floor above maintenance | 876.5 → **1,200** | 1,139.5 | 1,175.2 | floor 1,200 ≥ maintenance 1,175 → **no deficit** | – |
 
-| Mon rest | Tue 8 | Wed 6 | Thu 8 | Fri rest | Sat 12, 105 min | Sun 6 | Week | Real deficit |
-|---|---|---|---|---|---|---|---|---|
-| 1,652 | 2,050 | 1,860 | 2,050 | 1,652 | 3,290 | 1,860 | 14,414 | 631 a day |
+| Shown | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Week | Real deficit |
+|---|---|---|---|---|---|---|---|---|---|
+| K3 | 1,652 | 2,050 (8 km) | 1,860 (6 km) | 2,050 (8 km) | 1,652 | 3,290 (12 km, 105 min) | 1,860 (6 km) | **14,414** | **631 a day** |
+| K4 | 2,030 | 2,520 (8 km) | 2,300 (6 km) | 2,520 (8 km) | 2,030 | 3,960 (12 km, 105 min) | 2,300 (6 km) | **17,660** | **745 a day** |
+| K5 | 1,200 | 1,200 (5 km) | 1,200 | 1,200 | 1,200 | 1,200 (5 km) | 1,200 | **8,400** | **108 a day** |
+| K6 | 1,200 | 1,200 | 1,200 | 1,200 | 1,200 | 1,390 (5 km) | 1,200 | **8,590** | none: 52 a day above |
 
-## K4: Ion, man, deficit capped by B
-
-BMR **2,030** = floor · daily life 2,639.0 · maintenance 3,267.6 · min(A 1,210.0 · B 1,000 · C 1,045.6) → deficit **1,000**.
-Move: 0 (the deficit already equals min(B, C) = 1,000).
-
-| Mon rest | Tue 8 | Wed 6 | Thu 8 | Fri rest | Sat 12, 105 min | Sun 6 | Week | Real deficit |
-|---|---|---|---|---|---|---|---|---|
-| 2,030 | 2,520 | 2,300 | 2,520 | 2,030 | 3,960 | 2,300 | 17,660 | 745 a day |
-
-Why 745, not 1,000: Sat has no deficit and nothing can move (1,000 a week); Mon + Fri rise from 1,640 to the floor
-(2 × 390 = 780 a week). 1,780 ÷ 7 ≈ 255 a day less.
-
-## K5: older woman, the minimum decides
-
-BMR 951.5 → floor **1,200** (minimum) · daily life 1,237.0 · maintenance 1,308.4 · min(A 412.5 · B 1,000 · C 418.7) → deficit 410.
-The formula gives 830 (rest) and 1,080 (run days), all under 1,200 → **1,200 every day** · week 8,400 · real deficit **108 a day**.
-
-## K6: floor above maintenance → no deficit
-
-BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floor 1,200 ≥ maintenance 1,175 → **no deficit**, and the message
-"Eating less isn't safe for you. This plan has no deficit."
-
-- 6 rest days: 1,139.5, under the floor → **1,200** (the minimum protects nutrients).
-- Sat 5 km: 1,139.5 + 5 × 50 = 1,389.5 → **1,390**.
-- Week: 6 × 1,200 + 1,390 = **8,590** = **52 a day above maintenance**: (8,590 − 1,175.2 × 7) ÷ 7.
+- **K4, why 745, not 1,000:** Sat has no deficit and nothing can move (1,000 a week); Mon + Fri rise from 1,640 to the floor
+  (2 × 390 = 780 a week). 1,780 ÷ 7 ≈ 255 a day less.
+- **K5:** the formula gives 830 (rest) and 1,080 (run days), all under 1,200 → 1,200 every day.
+- **K6:** message "Eating less isn't safe for you. This plan has no deficit." Rest days: 1,139.5 → 1,200 (the minimum protects nutrients).
+  Sat: 1,139.5 + 5 × 50 = 1,389.5 → 1,390. Week: 6 × 1,200 + 1,390 = 8,590; (8,590 − 1,175.2 × 7) ÷ 7 = 52 a day above maintenance.
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
 
@@ -118,7 +105,7 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
 | | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
-| P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
+| P7 | **Goal check**: goal VDOT ÷ expected end VDOT: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
 | P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |
 | | Already over 75 km a week, or VDOT from a marathon: factor of the peak ÷ factor of the km now (no bonus for km already run) | |
 | P9 | **Training really done**: gain × km run ÷ km planned | ⚠ our estimate |
@@ -130,44 +117,46 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
-## V1–V3: from a race result to paces
-
-| Case | Input | Expected |
-|---|---|---|
-| V1 | Ana runs 10 km in 65:00 | VDOT **29.35** |
-| V2 | 5 km in 30:00 | VDOT **30.82** → predicted 10 km **1:02:23** |
-
-**V3: paces (min:s per km) and the predicted 10 km**
-
-| VDOT | Easy | Threshold | Interval | Repetition | 10 km |
-|---|---|---|---|---|---|
-| 20 (beginner) | 10:03–11:07 | 8:45 | 8:25 | 8:05 | 1:28:54 |
-| 29.35 (Ana) | 7:33–8:24 | 6:31 | 6:07 | 5:47 | 1:05:00 |
-| 40 | 5:56–6:38 | 5:06 | 4:40 | 4:20 | 50:01 |
-| 60 (very fit) | 4:17–4:48 | 3:40 | 3:22 | 3:07 | 35:22 |
-
-## V4–V5: break from running, weight change
+## V1–V5: race result, paces, break, weight change
 
 | Case | Input | Calculation | Expected |
 |---|---|---|---|
+| V1 | Ana runs 10 km in 65:00 | P1 | VDOT **29.35** |
+| V2 | 5 km in 30:00 | P1, then P2 | VDOT **30.82** → predicted 10 km **1:02:23** |
 | V4a | Ana, 30 days without running | 29.35 × (1 − 0.003 × (30 − 5)) = 29.35 × 0.925 | **27.15** |
 | V4b | Ana, 200 days without running | drop capped at 20%: 29.35 × 0.80 | **23.48** |
 | V5a | Ana 72 → 66 kg | 72 ÷ 66 | × **1.091** |
 | V5b | Ana 72 → 58 kg (BMI 22 = 59.9 kg) | 58 counts as 59.9: 72 ÷ 59.9 | × **1.202** |
 | V5c | Man 1.80 m, 150 → 120 kg | 150 ÷ 120 | × **1.250** |
 
-## V6: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
+| V3: VDOT → paces (min:s per km) | Easy | Threshold | Interval | Repetition | Predicted 10 km |
+|---|---|---|---|---|---|
+| 20 (beginner) | 10:03–11:07 | 8:45 | 8:25 | 8:05 | 1:28:54 |
+| 29.35 (Ana) | 7:33–8:24 | 6:31 | 6:07 | 5:47 | 1:05:00 |
+| 40 | 5:56–6:38 | 5:06 | 4:40 | 4:20 | 50:01 |
+| 60 (very fit) | 4:17–4:48 | 3:40 | 3:22 | 3:07 | 35:22 |
+
+## V6 and V10: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
 
 Start VDOT 29.35. Weight: 0.5 kg a week less, from 72 to 66 kg.
 Week 1: (29.35 + 0.35 × (52 − 29.35) ÷ 32) × 72 ÷ 71.5 = (29.35 + 0.248) × 1.007 = **29.80**. The same step every week:
 
-| Weeks | End weight | End VDOT | Goal ÷ end | Verdict |
-|---|---|---|---|---|
-| 8 | 68 kg | 32.98 | 1.085 | **Very hard**, realistic 58:55 |
-| 12 | 66 kg | 34.80 | 1.028 | **Ambitious, but possible** |
-| 20 | 66 kg | 35.99 | 0.994 | **Realistic** |
+| Weeks | End weight | End VDOT | Goal ÷ end | V6: verdict | Realistic | V10: no time picked, trains for | V10: 55:00 picked, trains for |
+|---|---|---|---|---|---|---|---|
+| 8 | 68 kg | 32.98 | 1.085 | **Very hard** | 58:55 | **57:59** | **57:59** (1.085 is over 1.06) |
+| 12 | 66 kg | 34.80 | 1.028 | **Ambitious, but possible** | 56:19 | **55:59** | **55:00** |
+| 20 | 66 kg | 35.99 | 0.994 | **Realistic** | 54:44 | **53:59** | **55:00** |
 
-Weeks needed for "realistic" = **19**: 35.87 ≥ 35.77 (18 weeks: 35.76).
+- **V6, weeks needed for "realistic"** = **19**: 35.87 ≥ 35.77 (18 weeks: 35.76).
+- **V10, what to change with 8 weeks:** **10 weeks** or more (35.77 ÷ 33.89 = 1.056; 9 weeks: 1.070), or an easier time:
+  32.98 × 1.06 = 34.96 → 56:05, rounded up to **56:10** (to 10 s for 5 and 10 km, to 1 min for longer races).
+- **V10, paces (P13)** for 55:00 in 12 weeks (35.77 ÷ 34.80 − 1 = 0.0281):
+
+| Week | VDOT of that week | × | VDOT for the paces | Easy | 10 km pace |
+|---|---|---|---|---|---|
+| 0 | 29.35 | 1 | 29.35 | 7:33–8:24 | **6:30** |
+| 6 | 32.07 | 1 + 0.0281 × 6 ÷ 12 = 1.014 | 32.52 | 6:58–7:47 | **5:58** |
+| 12 | 34.80 | 1.0281 | 35.77 | 6:28–7:14 | **5:30** |
 
 ## V7: marathon, the km factor (P8)
 
@@ -183,43 +172,17 @@ A runner with VDOT 40 on race day, 20 km a week at sign-up:
 
 ## V8: training really done (P9)
 
-VDOT 29.35, 16 weeks, weight stays the same, 10 km:
-
-| Km done | End VDOT | Time |
-|---|---|---|
-| 100% | 33.00 | 58:53 |
-| 80% | 32.32 | 59:56 |
-| 60% | 31.61 | 1:01:04 |
+| VDOT 29.35, 16 weeks, weight stays the same, 10 km | 100% of the km done | 80% | 60% |
+|---|---|---|---|
+| End VDOT | 33.00 | 32.32 | 31.61 |
+| Time | 58:53 | 59:56 | 1:01:04 |
 
 ## V9: the smallest training gain (P5)
 
 VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
 
-| Weeks | Calculation | Gain | Daniels' marathon plan |
-|---|---|---|---|
-| 18 | (16 × 0.35 + 2 × 0.22) ÷ 3 | **+2.01** | +2 |
-| 26 | (16 × 0.35 + 10 × 0.22) ÷ 3 | **+2.60** | +3 |
-
-## V10: the time the plan trains for, and its paces (P11–P13)
-
-Ana as in V6: 10 km, goal 55:00 = VDOT 35.77.
-
-| Weeks | Realistic | No time picked | 55:00 picked |
-|---|---|---|---|
-| 8 | 58:55 | trains for **57:59** | 1.085 is over 1.06: trains for **57:59** |
-| 12 | 56:19 | trains for **55:59** | 1.028: trains for **55:00** |
-| 20 | 54:44 | trains for **53:59** | 0.994: trains for **55:00** |
-
-What to change with 8 weeks: **10 weeks** or more (35.77 ÷ 33.89 = 1.056; 9 weeks: 1.070), or an easier time:
-32.98 × 1.06 = 34.96 → 56:05, rounded up to **56:10** (to 10 s for 5 and 10 km, to 1 min for longer races).
-
-Paces for 55:00 in 12 weeks (35.77 ÷ 34.80 − 1 = 0.0281):
-
-| Week | VDOT of that week | × | VDOT for the paces | Easy | 10 km pace |
-|---|---|---|---|---|---|
-| 0 | 29.35 | 1 | 29.35 | 7:33–8:24 | **6:30** |
-| 6 | 32.07 | 1 + 0.0281 × 6 ÷ 12 = 1.014 | 32.52 | 6:58–7:47 | **5:58** |
-| 12 | 34.80 | 1.0281 | 35.77 | 6:28–7:14 | **5:30** |
+- 18 weeks: (16 × 0.35 + 2 × 0.22) ÷ 3 = **+2.01** (Daniels' marathon plan: +2)
+- 26 weeks: (16 × 0.35 + 10 × 0.22) ÷ 3 = **+2.60** (Daniels' marathon plan: +3)
 
 ## Open points (they don't block the approval)
 
