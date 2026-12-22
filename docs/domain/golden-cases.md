@@ -1,7 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V8). Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V9). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
 
 ## Kcal rules, in the order the engine runs them
@@ -111,7 +111,7 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | | Interval under VDOT 31 = Threshold − 8 s per 400 m (− 1.2 s more for each VDOT point above 28) | |
 | | Repetition = Interval − 8 s per 400 m (− 7 from VDOT 48, − 6 from VDOT 50) | |
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
-| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in 0.25–1 | ⚠ our estimate |
+| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in ⅓–1 | ⚠ our estimate |
 | | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
 | P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
@@ -182,6 +182,15 @@ VDOT 29.35, 16 weeks, weight stays the same, 10 km:
 | 100% | 33.00 | 58:53 |
 | 80% | 32.32 | 59:56 |
 | 60% | 31.61 | 1:01:04 |
+
+## V9: the smallest training gain (P5)
+
+VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
+
+| Weeks | Calculation | Gain | Daniels' marathon plan |
+|---|---|---|---|
+| 18 | (16 × 0.35 + 2 × 0.22) ÷ 3 | **+2.01** | +2 |
+| 26 | (16 × 0.35 + 10 × 0.22) ÷ 3 | **+2.60** | +3 |
 
 ## Open points (they don't block the approval)
 
