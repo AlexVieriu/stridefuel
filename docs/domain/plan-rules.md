@@ -65,8 +65,10 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
 |---|---|---|---|---|---|
 | Run days | 3 | 4 | 5 | 6 | 7 |
 
-- **From zero:** only 3 or 4 can be picked, in both calculators. 5 or more opens at Intermediate (1,000 km).
-  Why: too many days at the start make people quit.
+- **From zero:** at most 4 days until the Normal plan adds up to 1,000 km (races included). After that week, up to the days picked.
+  - A plan that stays under 1,000 km: 5, 6 and 7 can't be picked, and the form says why.
+  - The peak limit × 0.7 (4 days) goes away only if the 1,000 km come before the race block starts.
+  - Why: too many days at the start make people quit.
 
 - **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
 - **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
