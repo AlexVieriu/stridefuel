@@ -41,6 +41,14 @@ The BMI steps are the usual health bands; what we do at each step is our own rul
 - **From zero, or under 13 km a week:** 8 run/walk weeks first (minutes, 3 days a week), on top of the preparation.
   "At least" for 5 km = 8 + 4. For the others = the first weeks where the peak passes the smallest peak below (half: 20 reach 25 km, 23 reach 31).
 
+The 8 run/walk weeks, the same 3 days a week (O). The total includes 10 min of easy walking:
+
+| Week | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Run + walk, min | 1 + 2 | 1 + 2 | 1.5 + 2 | 3 + 2 | 3 + 2 | 5 + 1 | 8 + 1 | 12 + 1 |
+| Times | 6 | 8 | 8 | 5 | 6 | 5 | 3 | 3 |
+| Total, min | 28 | 34 | 38 | 35 | 40 | 40 | 37 | 49 |
+
 ## Peak week (the most km in one week)
 
 | Step | Rule | Source |
@@ -128,6 +136,12 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Repetition | 5% of the week, at most 8 km | D |
 | Hard sessions a week | 2; only 1 for Beginner, under 4 run days, lighter and taper weeks; none in recovery weeks | O |
 | From zero (first race) or BMI 30+ | 1 a week, only in the last 8 weeks | O |
+| Warm-up + cool-down on a hard day | 3 km + 2 km; under 30 km a week 1.5 km + 1 km | O |
+| Between repeats | easy jog: 400 m (Interval), 200 m (Repetition). Too tired → walk: hitting the paces matters most | O |
+| No hard session | when the easy runs of that week would be under 2.5 km | O |
+| Race week | at most 4 runs, the race included | O |
+| Rounding | every run to 0.5 km | O |
+| Minutes of a run | from the VDOT of that week (P5), updated every week after the run/walk weeks | O |
 
 ## Around a race (% of the peak)
 
@@ -153,6 +167,8 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Beginner with more than 75 km a week now | ⛔ choose Intermediate, which needs a race or a test |
 | Km a week now ÷ run days now over 20 (100 km ÷ 3 days = 33 km a run) | ⛔ check the km or the run days (from 13 km a week) |
 | Last race faster than the world record for men or women ([sources.md](sources.md)) | ⛔ check the time |
+| Age under 18 or over 90 · height under 130 or over 220 cm · over 150 km a week now | ⛔ |
+| A normal run (not the long run) over 120 min | ⚠ more run days make it shorter, or it is a lot for this pace |
 | Too few weeks | ⛔ + the fewest weeks for this person + the race they can do on that date |
 | Losing weight to a target under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |
 | Losing weight to a target at BMI 20–22 | ⚠ below BMI 22, losing weight no longer raises the VDOT |

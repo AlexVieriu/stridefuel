@@ -119,7 +119,7 @@ VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
 | | move per day = deficit × m ÷ (7 − m) (m = days with a 90+ min run), but no day's deficit above min(B, C) | Engine |
 | R8 | **Floor** = the higher of 1,200 (women) / 1,500 (men) and BMR. Runs **last**, after every other step (R7, carb loading) | SF-16 |
 | | Floor ≥ maintenance → no deficit + message "Eating less isn't safe for you. This plan has no deficit." | |
-| | Cost: a slightly slower weight loss in some weeks; safety wins (plan §1.0) | |
+| | Cost: a slightly slower weight loss in some weeks; safety wins (plan §1.0). Race weeks count like any other week | |
 | R9 | **Rounding**: deficit **down** to 10 · day kcal to the nearest 10, half away from zero · BMR to 1 for the floor only | Engine |
 
 Calculations use exact values (BMR 1,440.25, not 1,440); only the results above are rounded.
