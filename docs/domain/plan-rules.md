@@ -23,8 +23,10 @@ Pain or 2 missed weeks → back to Normal.
 | Marathon | 16 | ⛔ | [Who can start](#who-can-start-a-marathon-plan) |
 
 - **Race block** = the last weeks, counted back from the race.
-- **Preparation** = the weeks before the block, never longer than the block. More time → the app adds a race or a test on the way:
+- **Preparation** = the weeks before the block, not longer than the block. More time → the app adds a race or a test on the way:
   a half before a marathon, a 10 km before a half, a 5 km test before a 10 km.
+- **Only if it costs nothing:** when the added race would lower the peak of the user's race, the app leaves it out.
+  The preparation is then longer than the block.
 - **From zero, or under 13 km a week:** 8 run/walk weeks first (minutes, 3 days a week), on top of the preparation.
   "At least" for 5 km = 8 + 4. For the others = the first weeks where the peak passes the smallest peak below (half: 20 reach 25 km, 23 reach 31).
 
@@ -37,7 +39,7 @@ Pain or 2 missed weeks → back to Normal.
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
 | Normal limit | the table below × most run days picked (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
 | From zero, up to 10 km | at most 28 km (longer races: the Normal limit) | O |
-| Level | Comeback = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the app) | O |
+| Level | From zero (run/walk) = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the app) | O |
 | Already above the table | Normal keeps the km now | O |
 | More km limit | Normal × 1.2; after 2,000 km in the app: last peak × 1.4 (under 60 km) or × 1.3 | O |
 
@@ -59,8 +61,16 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
 |---|---|---|---|---|---|
 | Run days | 3 | 4 | 5 | 6 | 7 |
 
+| Km a week (More km) | up to 19 | 20–40 | 41–64 | 65–115 | above 115 |
+|---|---|---|---|---|---|
+| Run days | 3 | 4 | 5 | 6 | 7 |
+
+- **From zero:** only 3 or 4 can be picked, in both calculators. 5 or more opens at Intermediate (1,000 km).
+  Why: too many days at the start make people quit.
+
 - **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
-- **More km** has its own "most run days", with 6 as the default.
+- **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
+  only 1.6 km for each weekly run.
 - **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
 
 ## Who can start a marathon plan
