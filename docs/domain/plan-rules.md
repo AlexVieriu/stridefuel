@@ -139,6 +139,9 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Which one, with 1 a week | Repetition → Interval from 8 weeks before the race (marathon 10) → Threshold in the last 5 weeks | O |
 | Warm-up + cool-down on a hard day | 3 km + 2 km; under 30 km a week 1.5 km + 1 km | O |
 | Between repeats | easy jog: 400 m (Interval), 200 m (Repetition). Too tired → walk: hitting the paces matters most | O |
+| From 1 to 2 a week | the 2nd one starts 2 weeks or more after a new run day, never in the last 5 weeks before a race | O |
+| Which one, with 2 a week | Repetition + Threshold → Interval + Threshold (same weeks as above) → Threshold + Interval in the last 5 | O |
+| The new 2nd session | for the first 3 weeks one of the two is always Threshold, the easiest to recover from | O |
 | No hard session | when the easy runs of that week would be under 2.5 km | O |
 | Race week | at most 4 runs, the race included | O |
 | Rounding | every run to 0.5 km | O |
@@ -157,6 +160,17 @@ With More km, the next load week is at most 80%. After a half or marathon the +1
 
 **On the way** = a race before a bigger goal, chosen by the user or added by the app. It never lowers the km of the goal: the peak limit
 comes from the goal race.
+
+**Test race** = a race inside the race block of the next race (the last 16 weeks before a marathon, 12 before the others). All O.
+
+- Automatic: the user adds the race, the app makes it a test race. Never a marathon, never longer than the goal: those stay official races.
+- It takes the place of the hard sessions of that week. A half also takes the place of the long run. 5 and 10 km keep the warm-up and cool-down.
+- No lighter weeks before it, no recovery weeks after it: the km of the week and the peak of the goal stay the same.
+- Its time replaces the calculated VDOT (P10), so the paces change from that week.
+- ⛔ in the last 3 weeks before a marathon (2 before the others), in the run/walk weeks and in recovery weeks.
+- ⛔ when the biggest week before it is under the smallest peak for its distance (10 km: 15 km, half: 30 km).
+- Example: 40 km a week now, marathon in week 24, 10 km in week 18: the peak stays 80 km. Week 18 (65 km) = 10 km race
+  with 5 km warm-up and cool-down, 16 km long run, easy 11.5 + 11.5 + 11 km.
 
 ## What the program form says
 
