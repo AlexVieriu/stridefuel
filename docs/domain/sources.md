@@ -8,7 +8,8 @@ Every number the engine uses for health or safety names its source here. Checked
 | BMR (R1, floor) | Mifflin-St Jeor formula (used by the prototype) | 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Paper not opened |
 | Deficit limit B: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
 | Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
-| No deficit on a 90+ min run (R7) | [Joint position, 2016][acsm-2016] (AND, DC, ACSM) | Not found yet (memory: carb loading > 90 min) | Paper exists |
+| 90+ min run (R7): 90-min mark | [Joint position, 2016][acsm-2016] (AND, DC, ACSM), p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
+| 90+ min run (R7): no deficit | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
 | NEAT 1.3 (R2, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
 | RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Defines energy availability; threshold not checked | Exists |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary |
@@ -18,6 +19,6 @@ AND = Academy of Nutrition and Dietetics · DC = Dietitians of Canada · ACSM = 
 [harvard-count]: https://www.health.harvard.edu/staying-healthy/calorie-counting-made-easy "Apr 3, 2024; reviewed by Howard E. LeWine, MD"
 [harvard-deficit]: https://www.health.harvard.edu/staying-healthy/calorie-deficit-explained-is-it-a-safe-sustainable-approach-to-weight-loss
 [uh]: https://www.uhhospitals.org/blog/articles/2026/05/a-safe-guide-to-eating-in-a-calorie-deficit
-[acsm-2016]: https://pubmed.ncbi.nlm.nih.gov/26917108/ "Nutrition and Athletic Performance"
+[acsm-2016]: https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf "Nutrition and Athletic Performance, DC copy, rev. Dec 2016; PubMed 26917108"
 [ioc-reds]: https://pubmed.ncbi.nlm.nih.gov/37752011/
 [eurostat]: https://ec.europa.eu/eurostat/statistics-explained/index.php/Overweight_and_obesity_-_BMI_statistics

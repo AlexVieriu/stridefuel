@@ -17,7 +17,7 @@ prototype: [README.md](README.md), "Where the engine differs".
 | | B fixed limit = **1,000** (women and men) | Source: search summary |
 | | C = 32% of maintenance | ⚠ no source |
 | R6 | **Day kcal** = daily life + that day's run kcal − deficit | Engine |
-| R7 | **Run of 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | ⚠ source to check |
+| R7 | **Run of 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | 90-min mark: sourced |
 | | move per day = deficit × m ÷ (7 − m) (m = days with a 90+ min run), but no day's deficit above min(B, C) | Engine |
 | R8 | **Floor**, last: never below the higher of 1,200 (women) / 1,500 (men) and BMR; floor ≥ maintenance → no deficit + message | SF-16 |
 | R9 | **Rounding**: deficit **down** to 10 · day kcal to the nearest 10, half away from zero · BMR to 1 for the floor only | Engine |
@@ -98,5 +98,4 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 
 | ⚠ | Question | Next step |
 |---|---|---|
-| 1 | Source for the 90-min rule (R7) | Open the 2016 joint position statement, quote the line in `sources.md` |
-| 2 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Park in plan §17; the numbers stay parameters |
+| 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Park in plan §17; the numbers stay parameters |
