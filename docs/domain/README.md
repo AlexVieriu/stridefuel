@@ -1,7 +1,34 @@
 # Domain rules
 
-Target design, not built yet. Weekly km, races and limits: [plan-rules.md](plan-rules.md). Golden cases (known inputs → expected
-results): [golden-cases.md](golden-cases.md).
+Target design, not built yet. Each rule is written in one file only; the others link to it. Reading order = the order the engine works in:
+
+| # | Step | Where |
+|---|---|---|
+| 1 | What the user enters | [Inputs](#inputs), below |
+| 2 | Fitness → race time, paces | [golden-cases.md](golden-cases.md): rules P1–P13, cases V1–V10 |
+| 3 | Weekly km, run days, sessions, messages | [plan-rules.md](plan-rules.md) |
+| 4 | Kcal of each day | [golden-cases.md](golden-cases.md): rules R1–R9, cases K1–K6 |
+| 5 | Safety checks | [Safety rules](#safety-rules-property-tested), below |
+| 6 | Where the numbers come from | [sources.md](sources.md) |
+
+## Inputs
+
+| The user enters | Used for |
+|---|---|
+| Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
+| Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
+| Km a week now, run days now, level | First weeks, peak, fewest weeks |
+| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 until the first test |
+| Races: distance + date | Weeks, race blocks, races on the way |
+| Most run days, for Normal and for More km | Run days, Normal limit |
+| Race time (optional) | P7, P11–P13 |
+| Doctor's or dietitian's OK, recent test, medical check | Open a ⛔ |
+
+| Changes during the plan | Used for |
+|---|---|
+| Km done, weight, new test or race | P9, P6, P10 |
+| Days without running | P4 |
+| Pain, 2 missed weeks | Back to Normal |
 
 ## Engine
 
@@ -53,47 +80,18 @@ StrideFuel.Engine/
 | Nutrition | Weight-loss mode | Performance / maintenance mode |
 | Fueling | Water + a little carbohydrate | 60–90 g carbs/h, carb loading, sodium |
 
-## Inputs
-
-| The user enters | Used for |
-|---|---|
-| Sex, age, height, weight now | BMR + floor (R1, R8), BMI limits, weight factor (P6) |
-| Target weight + pace (0.5, 0.75 or 1% a week) | Deficit (R5), weight on race day |
-| Km a week now, run days now, level | First weeks, peak, fewest weeks |
-| Last race or test: distance + time | VDOT (P1). None yet: VDOT 20 until the first test |
-| Races: distance + date | Weeks, race blocks, races on the way |
-| Most run days, for Normal and for More km | Run days, Normal limit |
-| Race time (optional) | P7, P11–P13 |
-| Doctor's or dietitian's OK, recent test, medical check | Open a ⛔ |
-
-| Changes during the plan | Used for |
-|---|---|
-| Km done, weight, new test or race | P9, P6, P10 |
-| Days without running | P4 |
-| Pain, 2 missed weeks | Back to Normal |
-
 ## Safety rules (property-tested)
 
 | Rule | Implementation |
 |---|---|
 | Screening | PAR-Q+ at sign-up; 18+ only |
-| Calorie floor | Checked last on every day's kcal: see [Calorie floor](#calorie-floor) |
+| Calorie floor | Checked last on every day's kcal: [golden-cases.md](golden-cases.md), R8 |
 | Target weight, weight-loss pace | [What the program form says](plan-rules.md#what-the-program-form-says); no deficit if underweight (BMI under 18.5) |
 | Km by BMI, marathon entry | [Body limits](plan-rules.md#body-limits) · [Who can start](plan-rules.md#who-can-start-a-marathon-plan) |
 | RED-S | Low energy availability → block deficit + warn |
 | Load spikes | Weekly growth cap ([plan-rules.md](plan-rules.md)); ACWR warning from V1.1 |
 | Injury | Pain check-in → triage → reduce / pause plan |
 | Disclaimer | Wellness app, not medical advice |
-
-## Calorie floor
-
-The lowest kcal we ever show = the higher of **1,200 (women) / 1,500 (men)** and **BMR** (kcal the body burns at rest, Mifflin-St Jeor).
-It runs **last**, on each day's final number, after every other step (long-run move, carb loading). Sources: [sources.md](sources.md).
-
-Worked numbers: [golden-cases.md](golden-cases.md) K1, K2 (Ana's rest days → 1,440), K5 (the 1,200 minimum), K6 (floor above maintenance).
-
-- **Floor at or above maintenance** (kcal that keep the weight): no deficit + the message "Eating less isn't safe for you. This plan has no deficit."
-- **Cost:** a slightly slower weight loss in some weeks; safety wins (plan §1.0).
 
 ## Where the engine differs from the prototype (`ComeBack-430-RO.html`)
 

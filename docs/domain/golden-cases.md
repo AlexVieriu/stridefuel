@@ -1,95 +1,8 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V10). Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft, ready for review**: VDOT and race goals (V1–V10), kcal (K1–K6). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
-
-## Kcal rules, in the order the engine runs them
-
-| # | Rule | Status |
-|---|---|---|
-| R1 | **BMR** (kcal the body burns at rest) = 10 × kg + 6.25 × cm − 5 × age − 161 (women) / + 5 (men) | Mifflin-St Jeor |
-| R2 | **Daily life** = BMR × **1.3** (NEAT: kcal for daily life without training), same for everyone | ⚠ no source |
-| R3 | **Run kcal** = km × kg, on the day of the run (pace barely changes the cost per km) | Prototype |
-| R4 | **Maintenance** (kcal that keep the weight) = daily life + this week's km × kg ÷ 7 | Prototype |
-| R5 | **Deficit** (kcal eaten below maintenance) = the smallest of A · B · C: | |
-| | A pace need = kg × pace % × 7,700 ÷ 7 (7,700 kcal ≈ 1 kg of body fat) | Prototype |
-| | B fixed limit = **1,000** (women and men) | Source: search summary |
-| | C = 32% of maintenance | ⚠ no source |
-| R6 | **Day kcal** = daily life + that day's run kcal − deficit | Engine |
-| R7 | **Run of 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | 90-min mark: sourced |
-| | move per day = deficit × m ÷ (7 − m) (m = days with a 90+ min run), but no day's deficit above min(B, C) | Engine |
-| R8 | **Floor**, last: never below the higher of 1,200 (women) / 1,500 (men) and BMR; floor ≥ maintenance → no deficit + message | SF-16 |
-| R9 | **Rounding**: deficit **down** to 10 · day kcal to the nearest 10, half away from zero · BMR to 1 for the floor only | Engine |
-
-Calculations use exact values (BMR 1,440.25, not 1,440); only the results above are rounded.
-**Real deficit** = (maintenance × 7 − the week's shown kcal) ÷ 7: what the user really saves after the 90-min days and the floor.
-
-## The people
-
-| Case | Person | Pace (weight lost per week) | Runs (km, minutes) |
-|---|---|---|---|
-| K1 | Ana · F · 30 · 165 cm · 72 kg | moderate 0.75% = 0.54 kg | Tue 6 · Thu 6 · Sat 7.5 (60 min) · Sun 5.5 = 25 km |
-| K2 | Ana, a bigger week | same | Tue 9 · Thu 9 · Sat 12 (96 min) · Sun 10 = 40 km |
-| K3 | Maria · F · 40 · 170 cm · 95 kg | fast 1% = 0.95 kg | Tue 8 · Wed 6 · Thu 8 · Sat 12 (105 min) · Sun 6 = 40 km |
-| K4 | Ion · M · 40 · 180 cm · 110 kg | fast 1% = 1.10 kg | same as Maria = 40 km |
-| K5 | Woman · 65 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Tue 5 · Sat 5 = 10 km |
-| K6 | Woman · 80 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Sat 5 (run-walk) |
-
-Long runs in K1–K4 follow the 30% limit ([plan-rules.md](plan-rules.md)). K5 and K6 test only the kcal floor.
-K3 and K4 need over 1,000 kcal a day (A = 1,045 and 1,210), so the program form blocks them. They test the second safety net: the engine
-caps the deficit for any input, for example a plan saved before a rule changed.
-
-## K1: Ana, normal week (long run 60 min)
-
-| Step | Calculation | Result |
-|---|---|---|
-| BMR | 10 × 72 + 6.25 × 165 − 5 × 30 − 161 | 1,440.25 → floor **1,440** |
-| Daily life | 1,440.25 × 1.3 | 1,872.3 |
-| Maintenance | 1,872.3 + 25 × 72 ÷ 7 (= 257.1) | 2,129.5 |
-| Deficit | min(A 594.0 · B 1,000 · C 681.4) = 594.0 → down to 10 | **590** |
-
-| | Mon rest | Tue 6 km | Wed rest | Thu 6 km | Fri rest | Sat 7.5 km | Sun 5.5 km | Week |
-|---|---|---|---|---|---|---|---|---|
-| 1,872.3 + run − 590 | 1,280 | 1,710 | 1,280 | 1,710 | 1,280 | 1,820 | 1,680 | |
-| **Shown (after floor)** | **1,440** | **1,710** | **1,440** | **1,710** | **1,440** | **1,820** | **1,680** | **11,240** |
-
-Real deficit: (2,129.5 × 7 − 11,240) ÷ 7 = **524 a day**. The floor adds 160 on each rest day.
-
-## K2: Ana, a bigger week with a long run over 90 min
-
-- Maintenance: 1,872.3 + 40 × 72 ÷ 7 (= 411.4) = 2,283.8 · min(A 594.0 · B 1,000 · C 730.8) → deficit **590**.
-- Sat: no deficit → 1,872.3 + 12 × 72 (= 864) = **2,740**.
-- Move: 590 × 1 ÷ 6 = **98.3** a day; 590 + 98.3 = 688.3 stays under min(B, C) = 730.8.
-
-| | Mon rest | Tue 9 km | Wed rest | Thu 9 km | Fri rest | Sat 12 km, 96 min | Sun 10 km | Week |
-|---|---|---|---|---|---|---|---|---|
-| 1,872.3 + run − 590 − 98.3 | 1,180 | 1,830 | 1,180 | 1,830 | 1,180 | 2,740 (no deficit) | 1,900 | |
-| **Shown (after floor)** | **1,440** | **1,830** | **1,440** | **1,830** | **1,440** | **2,740** | **1,900** | **12,620** |
-
-Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
-
-## K3–K6: what limits the deficit
-
-| Case | BMR → floor | Daily life | Maintenance | A · B · C → deficit | Move per day |
-|---|---|---|---|---|---|
-| K3 Maria: C decides | 1,651.5 → **1,652** | 2,147.0 | 2,689.8 | 1,045.0 · 1,000 · 860.7 → **860** | 860 ÷ 6 = 143, but C leaves 860.7 − 860 → **1** |
-| K4 Ion: B decides | 2,030 → **2,030** | 2,639.0 | 3,267.6 | 1,210.0 · 1,000 · 1,045.6 → **1,000** | 0: already equals min(B, C) = 1,000 |
-| K5: the 1,200 minimum decides | 951.5 → **1,200** | 1,237.0 | 1,308.4 | 412.5 · 1,000 · 418.7 → **410** | – |
-| K6: floor above maintenance | 876.5 → **1,200** | 1,139.5 | 1,175.2 | floor 1,200 ≥ maintenance 1,175 → **no deficit** | – |
-
-| Shown | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Week | Real deficit |
-|---|---|---|---|---|---|---|---|---|---|
-| K3 | 1,652 | 2,050 (8 km) | 1,860 (6 km) | 2,050 (8 km) | 1,652 | 3,290 (12 km, 105 min) | 1,860 (6 km) | **14,414** | **631 a day** |
-| K4 | 2,030 | 2,520 (8 km) | 2,300 (6 km) | 2,520 (8 km) | 2,030 | 3,960 (12 km, 105 min) | 2,300 (6 km) | **17,660** | **745 a day** |
-| K5 | 1,200 | 1,200 (5 km) | 1,200 | 1,200 | 1,200 | 1,200 (5 km) | 1,200 | **8,400** | **108 a day** |
-| K6 | 1,200 | 1,200 | 1,200 | 1,200 | 1,200 | 1,390 (5 km) | 1,200 | **8,590** | none: 52 a day above |
-
-- **K4, why 745, not 1,000:** Sat has no deficit and nothing can move (1,000 a week); Mon + Fri rise from 1,640 to the floor
-  (2 × 390 = 780 a week). 1,780 ÷ 7 ≈ 255 a day less.
-- **K5:** the formula gives 830 (rest) and 1,080 (run days), all under 1,200 → 1,200 every day.
-- **K6:** message "Eating less isn't safe for you. This plan has no deficit." Rest days: 1,139.5 → 1,200 (the minimum protects nutrients).
-  Sat: 1,139.5 + 5 × 50 = 1,389.5 → 1,390. Week: 6 × 1,200 + 1,390 = 8,590; (8,590 − 1,175.2 × 7) ÷ 7 = 52 a day above maintenance.
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
 
@@ -118,6 +31,8 @@ Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
 ## V1–V5: race result, paces, break, weight change
+
+Ana = woman, 30 years, 165 cm, 72 kg (the same person as in K1).
 
 | Case | Input | Calculation | Expected |
 |---|---|---|---|
@@ -183,6 +98,95 @@ VDOT 45: (52 − 45) ÷ 32 = 0.22 is under the minimum, so ⅓ counts.
 
 - 18 weeks: (16 × 0.35 + 2 × 0.22) ÷ 3 = **+2.01** (Daniels' marathon plan: +2)
 - 26 weeks: (16 × 0.35 + 10 × 0.22) ÷ 3 = **+2.60** (Daniels' marathon plan: +3)
+
+## Kcal rules, in the order the engine runs them
+
+| # | Rule | Status |
+|---|---|---|
+| R1 | **BMR** (kcal the body burns at rest) = 10 × kg + 6.25 × cm − 5 × age − 161 (women) / + 5 (men) | Mifflin-St Jeor |
+| R2 | **Daily life** = BMR × **1.3** (NEAT: kcal for daily life without training), same for everyone | ⚠ no source |
+| R3 | **Run kcal** = km × kg, on the day of the run (pace barely changes the cost per km) | Prototype |
+| R4 | **Maintenance** (kcal that keep the weight) = daily life + this week's km × kg ÷ 7 | Prototype |
+| R5 | **Deficit** (kcal eaten below maintenance) = the smallest of A · B · C: | |
+| | A pace need = kg × pace % × 7,700 ÷ 7 (7,700 kcal ≈ 1 kg of body fat) | Prototype |
+| | B fixed limit = **1,000** (women and men) | Source: search summary |
+| | C = 32% of maintenance | ⚠ no source |
+| R6 | **Day kcal** = daily life + that day's run kcal − deficit | Engine |
+| R7 | **Run of 90+ min**: that day = daily life + run kcal, no deficit. Its share moves to the other days: | 90-min mark: sourced |
+| | move per day = deficit × m ÷ (7 − m) (m = days with a 90+ min run), but no day's deficit above min(B, C) | Engine |
+| R8 | **Floor** = the higher of 1,200 (women) / 1,500 (men) and BMR. Runs **last**, after every other step (R7, carb loading) | SF-16 |
+| | Floor ≥ maintenance → no deficit + message "Eating less isn't safe for you. This plan has no deficit." | |
+| | Cost: a slightly slower weight loss in some weeks; safety wins (plan §1.0) | |
+| R9 | **Rounding**: deficit **down** to 10 · day kcal to the nearest 10, half away from zero · BMR to 1 for the floor only | Engine |
+
+Calculations use exact values (BMR 1,440.25, not 1,440); only the results above are rounded.
+**Real deficit** = (maintenance × 7 − the week's shown kcal) ÷ 7: what the user really saves after the 90-min days and the floor.
+
+## The people in K1–K6
+
+| Case | Person | Pace (weight lost per week) | Runs (km, minutes) |
+|---|---|---|---|
+| K1 | Ana · F · 30 · 165 cm · 72 kg | moderate 0.75% = 0.54 kg | Tue 6 · Thu 6 · Sat 7.5 (60 min) · Sun 5.5 = 25 km |
+| K2 | Ana, a bigger week | same | Tue 9 · Thu 9 · Sat 12 (96 min) · Sun 10 = 40 km |
+| K3 | Maria · F · 40 · 170 cm · 95 kg | fast 1% = 0.95 kg | Tue 8 · Wed 6 · Thu 8 · Sat 12 (105 min) · Sun 6 = 40 km |
+| K4 | Ion · M · 40 · 180 cm · 110 kg | fast 1% = 1.10 kg | same as Maria = 40 km |
+| K5 | Woman · 65 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Tue 5 · Sat 5 = 10 km |
+| K6 | Woman · 80 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Sat 5 (run-walk) |
+
+Long runs in K1–K4 follow the 30% limit ([plan-rules.md](plan-rules.md)). K5 and K6 test only the kcal floor.
+K3 and K4 need over 1,000 kcal a day (A = 1,045 and 1,210), so the program form blocks them. They test the second safety net: the engine
+caps the deficit for any input, for example a plan saved before a rule changed.
+
+## K1: Ana, normal week (long run 60 min)
+
+| Step | Calculation | Result |
+|---|---|---|
+| BMR | 10 × 72 + 6.25 × 165 − 5 × 30 − 161 | 1,440.25 → floor **1,440** |
+| Daily life | 1,440.25 × 1.3 | 1,872.3 |
+| Maintenance | 1,872.3 + 25 × 72 ÷ 7 (= 257.1) | 2,129.5 |
+| Deficit | min(A 594.0 · B 1,000 · C 681.4) = 594.0 → down to 10 | **590** |
+
+| | Mon rest | Tue 6 km | Wed rest | Thu 6 km | Fri rest | Sat 7.5 km | Sun 5.5 km | Week |
+|---|---|---|---|---|---|---|---|---|
+| 1,872.3 + run − 590 | 1,280 | 1,710 | 1,280 | 1,710 | 1,280 | 1,820 | 1,680 | |
+| **Shown (after floor)** | **1,440** | **1,710** | **1,440** | **1,710** | **1,440** | **1,820** | **1,680** | **11,240** |
+
+Real deficit: (2,129.5 × 7 − 11,240) ÷ 7 = **524 a day**. The floor adds 160 on each rest day.
+
+## K2: Ana, a bigger week with a long run over 90 min
+
+- Maintenance: 1,872.3 + 40 × 72 ÷ 7 (= 411.4) = 2,283.8 · min(A 594.0 · B 1,000 · C 730.8) → deficit **590**.
+- Sat: no deficit → 1,872.3 + 12 × 72 (= 864) = **2,740**.
+- Move: 590 × 1 ÷ 6 = **98.3** a day; 590 + 98.3 = 688.3 stays under min(B, C) = 730.8.
+
+| | Mon rest | Tue 9 km | Wed rest | Thu 9 km | Fri rest | Sat 12 km, 96 min | Sun 10 km | Week |
+|---|---|---|---|---|---|---|---|---|
+| 1,872.3 + run − 590 − 98.3 | 1,180 | 1,830 | 1,180 | 1,830 | 1,180 | 2,740 (no deficit) | 1,900 | |
+| **Shown (after floor)** | **1,440** | **1,830** | **1,440** | **1,830** | **1,440** | **2,740** | **1,900** | **12,620** |
+
+Real deficit: (2,283.8 × 7 − 12,620) ÷ 7 = **481 a day**.
+
+## K3–K6: what limits the deficit
+
+| Case | BMR → floor | Daily life | Maintenance | A · B · C → deficit | Move per day |
+|---|---|---|---|---|---|
+| K3 Maria: C decides | 1,651.5 → **1,652** | 2,147.0 | 2,689.8 | 1,045.0 · 1,000 · 860.7 → **860** | 860 ÷ 6 = 143, but C leaves 860.7 − 860 → **1** |
+| K4 Ion: B decides | 2,030 → **2,030** | 2,639.0 | 3,267.6 | 1,210.0 · 1,000 · 1,045.6 → **1,000** | 0: already equals min(B, C) = 1,000 |
+| K5: the 1,200 minimum decides | 951.5 → **1,200** | 1,237.0 | 1,308.4 | 412.5 · 1,000 · 418.7 → **410** | – |
+| K6: floor above maintenance | 876.5 → **1,200** | 1,139.5 | 1,175.2 | floor 1,200 ≥ maintenance 1,175 → **no deficit** | – |
+
+| Shown | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Week | Real deficit |
+|---|---|---|---|---|---|---|---|---|---|
+| K3 | 1,652 | 2,050 (8 km) | 1,860 (6 km) | 2,050 (8 km) | 1,652 | 3,290 (12 km, 105 min) | 1,860 (6 km) | **14,414** | **631 a day** |
+| K4 | 2,030 | 2,520 (8 km) | 2,300 (6 km) | 2,520 (8 km) | 2,030 | 3,960 (12 km, 105 min) | 2,300 (6 km) | **17,660** | **745 a day** |
+| K5 | 1,200 | 1,200 (5 km) | 1,200 | 1,200 | 1,200 | 1,200 (5 km) | 1,200 | **8,400** | **108 a day** |
+| K6 | 1,200 | 1,200 | 1,200 | 1,200 | 1,200 | 1,390 (5 km) | 1,200 | **8,590** | none: 52 a day above |
+
+- **K4, why 745, not 1,000:** Sat has no deficit and nothing can move (1,000 a week); Mon + Fri rise from 1,640 to the floor
+  (2 × 390 = 780 a week). 1,780 ÷ 7 ≈ 255 a day less.
+- **K5:** the formula gives 830 (rest) and 1,080 (run days), all under 1,200 → 1,200 every day.
+- **K6:** the user sees the R8 message. Rest days: 1,139.5 → 1,200 (the minimum protects nutrients).
+  Sat: 1,139.5 + 5 × 50 = 1,389.5 → 1,390. Week: 6 × 1,200 + 1,390 = 8,590; (8,590 − 1,175.2 × 7) ÷ 7 = 52 a day above maintenance.
 
 ## Open points (they don't block the approval)
 

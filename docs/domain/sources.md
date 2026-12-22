@@ -1,23 +1,24 @@
 # Sources for the domain rules
 
-Every number the engine uses for health or safety names its source here. Checked = the date someone read the page itself.
+Every number the engine uses for health or safety names its source here, in the order of the engine (P rules, km, R rules).
+Checked = the date someone read the page itself.
 
 | Rule | Source | What it says | Checked |
 |---|---|---|---|
-| Floor: 1,200 (F) / 1,500 (M) | [Harvard: calorie counting][harvard-count] (2024) | Not below 1,200 / 1,500 a day unless supervised (nutrients) | 2026-12-18 |
-| BMR (R1, floor) | Mifflin-St Jeor formula (used by the prototype) | 10 × kg + 6.25 × cm − 5 × age + 5 (men) / − 161 (women) | Paper not opened |
-| Deficit limit B: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
-| Deficit limit C: 32% of maintenance | None yet (prototype number) | — | — |
-| Deficit ⚠ at 1% a week; target weight ⛔ under BMI 20 | Our rule · prototype number | — | — |
-| BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | The bands only; our km limits are our own | Page not opened |
-| R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
-| R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
 | P1–P4, P6 + km limits marked D | Jack Daniels, *Daniels' Running Formula*, ch. 4, 5, 9 | Our formulas fit his tables within 5 s/km | 2026-12-22 |
 | P5: the gain slows down | Jack Daniels, ch. 2 + marathon plans (+1 VDOT every 6–8 weeks) | VDOT 45, 18 weeks: ours +2.0, his +2 | 2026-12-22 |
 | P7, P9, P11–P13 | Our rules. P7: the prototype's 1.06 | — | — |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | Search summary |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 6.7% slower (ours 7.1%) | Search summary |
-| NEAT 1.3 (R2, plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
+| BMI bands 18.5 / 30 / 40 | WHO adult BMI classes: underweight, obesity, obesity class III | The bands only; our km limits are our own | Page not opened |
+| R1, BMR | Mifflin-St Jeor formula (used by the prototype) | The formula in R1 | Paper not opened |
+| R2, NEAT 1.3 (plan §17) | None yet. FAO/WHO/UNU 2001 PAL bands include exercise, so they don't fit here | — | — |
+| R5 B, deficit limit: 1,000 (everyone) | [Harvard][harvard-deficit] · [UH Hospitals][uh] | 500–1,000 kcal a day, same for women and men | Search summary |
+| R5 C, deficit limit: 32% of maintenance | None yet (prototype number) | — | — |
+| Deficit ⚠ at 1% a week; target weight ⛔ under BMI 20 | Our rule · prototype number | — | — |
+| R7: the 90-min mark | [Joint position, 2016][acsm-2016], p. 26 + Table 1 | "Events >90 minutes … may benefit from higher glycogen stores" | 2026-12-22 |
+| R7: no deficit that day | Our rule, built on the line above: refuel those days instead of cutting | Not in the paper | — |
+| R8, floor: 1,200 (F) / 1,500 (M) | [Harvard: calorie counting][harvard-count] (2024) | Not below 1,200 / 1,500 a day unsupervised (nutrients) | 2026-12-18 |
 | RED-S (phase 1) | [IOC 2023 consensus on REDs][ioc-reds], Br J Sports Med 2023;57(17) | Defines energy availability; threshold not checked | Exists |
 | User mix (demand test) | [Eurostat: BMI statistics][eurostat] | 50.6% of EU people aged 16+ were overweight in 2022 | Search summary |
 
