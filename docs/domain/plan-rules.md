@@ -1,6 +1,6 @@
 # Training plan rules
 
-How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P7.
+How the engine turns race + km now + body into weekly km. All numbers are parameters. Paces: [golden-cases.md](golden-cases.md), P1–P10.
 Source: **D** = the idea or limit comes from Daniels · **O** = our own number (estimate).
 
 ## Two calculators
@@ -117,7 +117,7 @@ Examples:
 
 - Man, 178 cm, from zero, half in 12 weeks: "⛔ You need at least 23 weeks for a half. On your date you can run a 5 km."
 - The same man, target 60 kg: "⛔ BMI 18.9 is too low. Choose at least 64 kg." (20 × 1.78² = 63.4)
-- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:38. For 55:00 you need about 14 weeks." (golden case V6)
+- Ana, 10 km in 55:00, 8 weeks: "⚠ Very hard. Realistic: 58:55. For 55:00 you need about 19 weeks." (golden case V6)
 
 ## From week to week
 

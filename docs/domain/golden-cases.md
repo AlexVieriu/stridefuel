@@ -1,7 +1,7 @@
 # Golden cases (DRAFT, SF-17)
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: kcal (K1–K6), VDOT and the 10 km goal (V1–V6). Sources: [sources.md](sources.md). Rules that differ from the
+Status: **draft, ready for review**: kcal (K1–K6), VDOT and race goals (V1–V8). Sources: [sources.md](sources.md). Rules that differ from the
 prototype: [README.md](README.md), "Where the engine differs".
 
 ## Kcal rules, in the order the engine runs them
@@ -111,9 +111,14 @@ BMR 876.5 → floor **1,200** · daily life 1,139.5 · maintenance 1,175.2. Floo
 | | Interval under VDOT 31 = Threshold − 8 s per 400 m (− 1.2 s more for each VDOT point above 28) | |
 | | Repetition = Interval − 8 s per 400 m (− 7 from VDOT 48, − 6 from VDOT 50) | |
 | P4 | **Break**: VDOT × (1 − 0.003 × (days without running − 5)), no drop up to 5 days, at most − 20% | Fitted to Daniels |
-| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17–32) · +0.12 (33+), × (52 − VDOT) ÷ 32, kept in 0.25–1 | ⚠ our estimate |
+| P5 | **Training gain** per week: +0.35 (weeks 1–16) · +0.22 (17 and later), × (52 − VDOT of that week) ÷ 32, kept in 0.25–1 | ⚠ our estimate |
+| | Each week: new VDOT = (VDOT + gain) × weight factor (P6) of that week | |
 | P6 | **Weight factor** = kg before ÷ kg after; neither weight counts below BMI 22 (the BMI 22 limit is ours) | Daniels |
 | P7 | **Goal check**: goal VDOT ÷ expected VDOT at the end: ≤ 1 realistic · ≤ 1.06 ambitious · above: very hard (+ realistic time, weeks) | ⚠ our estimate |
+| P8 | **Km factor**, marathon only = 1 − 0.15 × (1 − peak km ÷ 75), km counted up to 120. Multiplies the VDOT on race day | ⚠ our estimate |
+| | Already over 75 km a week, or VDOT from a marathon: factor of the peak ÷ factor of the km now (no bonus for km already run) | |
+| P9 | **Training really done**: gain × km run ÷ km planned | ⚠ our estimate |
+| P10 | **New test or race**: its VDOT replaces the calculated one; the week count goes on | Engine |
 
 Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces and times to the second.
 
@@ -145,19 +150,43 @@ Tests compare VDOT to ±0.01 and times to ±1 s. Shown: VDOT to 1 decimal, paces
 
 ## V6: Ana's goal, 10 km in 55:00 (goal VDOT 35.77)
 
-Start VDOT 29.35. End VDOT = (29.35 + training gain) × weight factor. End weight = what her weight plan reaches.
+Start VDOT 29.35. Weight: 0.5 kg a week less, from 72 to 66 kg.
+Week 1: (29.35 + 0.35 × (52 − 29.35) ÷ 32) × 72 ÷ 71.5 = (29.35 + 0.248) × 1.007 = **29.80**. The same step every week:
 
-| Weeks | Training gain (P5) | End weight | End VDOT | Goal ÷ end | Verdict |
-|---|---|---|---|---|---|
-| 8 | +1.98 | 68 kg | 33.17 | 1.078 | **Very hard**, realistic ~58:38 |
-| 12 | +2.97 | 66 kg | 35.26 | 1.015 | **Ambitious, but possible** |
-| 20 | +4.59 | 66 kg | 37.02 | 0.966 | **Realistic** |
+| Weeks | End weight | End VDOT | Goal ÷ end | Verdict |
+|---|---|---|---|---|
+| 8 | 68 kg | 32.98 | 1.085 | **Very hard**, realistic 58:55 |
+| 12 | 66 kg | 34.80 | 1.028 | **Ambitious, but possible** |
+| 20 | 66 kg | 35.99 | 0.994 | **Realistic** |
 
-Weeks needed for "realistic" = **14**: (29.35 + 3.47) × 72 ÷ 66 = 35.80 ≥ 35.77 (13 weeks: 35.53).
+Weeks needed for "realistic" = **19**: 35.87 ≥ 35.77 (18 weeks: 35.76).
+
+## V7: marathon, the km factor (P8)
+
+A runner with VDOT 40 on race day, 20 km a week at sign-up:
+
+| Peak week | Factor | VDOT for the marathon | Time |
+|---|---|---|---|
+| 35 km | 1 − 0.15 × (1 − 35 ÷ 75) = 0.92 | 36.80 | 4:05:52 |
+| 75 km | 1 | 40.00 | 3:49:37 |
+| 90 km | 1.03 | 41.20 | 3:44:05 |
+| 120 km or more | 1.09 | 43.60 | 3:33:49 |
+| 120 km, already 90 km a week at sign-up | 1.09 ÷ 1.03 = 1.058 | 42.33 | 3:39:08 |
+
+## V8: training really done (P9)
+
+VDOT 29.35, 16 weeks, weight stays the same, 10 km:
+
+| Km done | End VDOT | Time |
+|---|---|---|
+| 100% | 33.00 | 58:53 |
+| 80% | 32.32 | 59:56 |
+| 60% | 31.61 | 1:01:04 |
 
 ## Open points (they don't block the approval)
 
 | ⚠ | Question | Next step |
 |---|---|---|
 | 1 | Sources for NEAT 1.3 (R2) and the 32% limit (R5 C) | Parked in plan §17; the numbers stay parameters |
-| 2 | P5 and P7 (training gain, goal bands) have no source | Keep as parameters; mark "estimate" in the app |
+| 2 | The exact numbers of P5, P7, P8 and P9 are our estimates | Keep as parameters; mark "estimate" in the app |
+| 3 | Eating less while losing weight may slow the training gain; no number found | Compare with real test results of users |
