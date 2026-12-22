@@ -81,7 +81,8 @@ The user picks the **most** run days (3–6, or 7 for more than 115 km a week). 
   - A plan that stays under 1,000 km: 5, 6 and 7 can't be picked, and the form says why.
   - The peak limit × 0.7 (4 days) goes away only if the 1,000 km come before the race block starts.
   - Why: too many days at the start make people quit.
-- **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
+- **Already running more days?** The app keeps them: the most run days can't be fewer than the run days now, in Normal and More km.
+  Under 20 km a week the plan uses at most 4, and the form says why: 13 km ÷ 5 = 2.6 km a run is too short.
 - **More km** has its own "most run days", with 6 as the default. Its days come earlier, because the km may grow
   only 1.6 km for each weekly run.
 - **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
