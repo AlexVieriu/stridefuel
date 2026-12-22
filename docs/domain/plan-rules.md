@@ -25,7 +25,7 @@ Pain or 2 missed weeks → back to Normal.
 
 | Step | Rule | Source |
 |---|---|---|
-| First race | km now × 1.3 (Beginner) or × 1.5 (Intermediate, Advanced) × 1.05^(0.75 × preparation weeks) | O |
+| First race | km now × 1.3 (Beginner) or × 1.5 (Intermediate, Advanced) × 1.05^(0.75 × weeks before the race block*) | O |
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
 | Normal limit | the table below × run days (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
 | From zero, up to 10 km | at most 28 km | O |
@@ -39,7 +39,22 @@ Pain or 2 missed weeks → back to Normal.
 | Half | 55 / 75 / 105 km | 120 km | 30 km |
 | Marathon | 75 / 90 / 105 km | 135 km | 50 km |
 
+\* All the weeks from today to the race block, counted before the app adds a race on the way.
 Distances between two rows: in proportion (16 km sits between 10 km and half).
+
+## Who can start a marathon plan
+
+⛔ unless all three are true (our own numbers, O). Then the app offers a 10 km or a half first, or a later date.
+
+1. **Enough time:** the Normal peak reaches 50 km.
+2. **At least 4 run days a week.** With 3 days the Normal limit is 75 × 0.65 = 49 km.
+3. **BMI under 30** when the race block (the last 16 weeks) starts.
+
+Fewest weeks for a Beginner with 4 or more run days:
+
+| Km a week now | 0, or under 13 | 13 | 20 | 30 | 39 or more |
+|---|---|---|---|---|---|
+| Weeks | 54 (8 run/walk + 46) | 46 | 34 | 23 | 16 |
 
 ## From week to week
 
