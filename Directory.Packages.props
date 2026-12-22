@@ -5,14 +5,16 @@
   </PropertyGroup>
   <ItemGroup Label="Aspire">
     <!-- AppHost; .Dotnet = AddDotnetProject -->
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
     <!-- AppHost: Postgres in Docker -->
-    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="17.0.2" />
     <!-- API: Postgres connection + health check -->
-    <PackageVersion Include="Aspire.Npgsql" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Npgsql" Version="17.0.2" />
     <!-- Tests: start the whole AppHost inside a test -->
-    <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.2" />
+    <!-- Security fix (GHSA-r5w3-c3gf-w53h): Aspire brings 18.1.0. Remove when Aspire asks for 18.1.2+ -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
   <ItemGroup Label="ServiceDefaults">
     <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.1.0" />

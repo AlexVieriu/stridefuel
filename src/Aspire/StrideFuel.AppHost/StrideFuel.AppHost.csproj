@@ -10,6 +10,8 @@
     <PackageReference Include="Aspire.Hosting.AppHost" />
     <PackageReference Include="Aspire.Hosting.Dotnet" />
     <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    <!-- Only to replace the vulnerable version that Aspire brings -->
+    <PackageReference Include="YamlDotNet" />
   </ItemGroup>
 
 </Project>
