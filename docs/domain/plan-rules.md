@@ -32,9 +32,10 @@ Pain or 2 missed weeks → back to Normal.
 
 | Step | Rule | Source |
 |---|---|---|
-| First race | km now × 1.3 (Beginner) or × 1.5 (Intermediate, Advanced) × 1.05^(0.75 × weeks before the race block*) | O |
+| First race | km now × 1.3 (Beginner) or × 1.5 (Intermediate, Advanced) × 1.05^(0.75 × weeks before the race block**) | O |
+| First race = 16 km or half | never under what someone from zero reaches at the same point, up to the smallest peak* | O |
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
-| Normal limit | the table below × run days (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
+| Normal limit | the table below × most run days picked (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
 | From zero, up to 10 km | at most 28 km (longer races: the Normal limit) | O |
 | Level | Comeback = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the app) | O |
 | Already above the table | Normal keeps the km now | O |
@@ -47,15 +48,28 @@ Pain or 2 missed weeks → back to Normal.
 | Half | 55 / 75 / 105 km | 120 km | 30 km |
 | Marathon | 75 / 90 / 105 km | 135 km | 50 km |
 
-\* All the weeks from today to the race block, counted before the app adds a race on the way.
+\* From 13 km a week: half = 15 weeks (23 from zero − 8 run/walk weeks), 16 km = 12.  
+\*\* All the weeks from today to the race block, counted before the app adds a race on the way.
 Distances between two rows: in proportion (16 km sits between 10 km and half).
+
+## Run days
+
+The user picks the **most** run days (3–6). The km of the week decide how many are used, never more than picked.
+
+| Km a week (Normal) | up to 40 | 41–63 | 64–100 | 101–115 | above 115 |
+|---|---|---|---|---|---|
+| Run days | 3 | 4 | 5 | 6 | 7, only if the user picks it |
+
+- **Already running more days?** The app keeps them, up to the most picked. Under 20 km a week: at most 4.
+- **More km** has its own "most run days", with 6 as the default.
+- **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
 
 ## Who can start a marathon plan
 
 ⛔ unless all three are true (our own numbers, O). Then the app offers a 10 km or a half first, or a later date.
 
 1. **Enough time:** the Normal peak reaches the smallest peak (table above).
-2. **At least 4 run days a week.** With 3 days the Normal limit is 75 × 0.65 = 49 km.
+2. **The user picks at least 4 run days.** With 3 days the Normal limit is 75 × 0.65 = 49 km.
 3. **BMI under 30** when the race block (the last 16 weeks) starts.
 
 Fewest weeks for a Beginner with 4 or more run days:
@@ -77,13 +91,15 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a later date, a higher target weight or a slower pace |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
 | Race time: goal check P7 | ✓ realistic · ⚠ ambitious · strong ⚠ very hard, with the realistic time + the weeks needed |
+| Marathon under 3 h with a peak under 80 km | ⚠ "Your km are low for this time" + the number of days that allows 80 km or more |
+| Race time that counts on losing weight | "This time depends on reaching X kg" + the time without the weight loss |
 | Race time that needs a VDOT over 55 | ⛔ until: a test or race in the last 6 weeks + a medical check in the last 12 months |
 
 - **Why a very hard race time is ⚠, not ⛔:** training paces come from the fitness now, not from the goal.
 - **Weeks needed** = the first number of weeks where goal VDOT ÷ expected VDOT is ≤ 1.
 - **Keeping the weight** is always allowed, also at BMI 18.5–20.
 - **Why the pace, not a fixed number of kcal:** 700 kcal a day is 1.27% a week for 50 kg, but only 0.55% for 115 kg.
-- **Source:** the prototype's form, except the fewest weeks and the ⚠ at the fast pace (O).
+- **Source:** the prototype's form, except the fewest weeks, the ⚠ at the fast pace, the 80 km and the weight message (O).
 
 Examples:
 
@@ -101,13 +117,13 @@ Examples:
 | After a race | km already reached before the race don't count for the Normal growth limit | O |
 | Growth limit (More km) | first race: at most 20% above Normal · later races: one step (as above) every 4 weeks | O |
 | Shape | preparation climbs to 80% of the peak, the race block goes from 80% to 100% | O |
-| 7 run days | only above 100 km a week | O |
 
 ## Sessions
 
 | Session | Limit | Source |
 |---|---|---|
 | Long run | 30% of the week (25% from 64 km), at most 150 min | D |
+| Long run with few run days | 3 days: 40% of the week · 4 days: 30% also from 64 km | O |
 | Long run, last 10 weeks before 16 km or longer | 40% of the week (30% from 64 km); 16 km and half: only up to 75% of the race km | O |
 | Long run, growth | at most 3 km more than the longest of the last 4 weeks | O |
 | Threshold | 10% of the week, and 30 min (up to 64 km) · 36 (up to 113 km) · 45 (above) | D |
