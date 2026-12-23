@@ -1,2 +1,5 @@
 # Store text files with LF in git; Git converts them for each OS on checkout
 * text=auto
+
+# Git hooks are shell scripts: they break with Windows line endings
+.githooks/* text eol=lf

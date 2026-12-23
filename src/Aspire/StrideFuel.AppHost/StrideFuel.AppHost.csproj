@@ -1,0 +1,17 @@
+<!-- Local development only. No Aspire.AppHost.Sdk: obsolete in Aspire 17 (ASPIRE012). -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UserSecretsId>stridefuel-apphost</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" />
+    <PackageReference Include="Aspire.Hosting.PostgreSQL" />
+    <!-- Only to replace the vulnerable version that Aspire brings -->
+    <PackageReference Include="YamlDotNet" />
+  </ItemGroup>
+
+</Project>

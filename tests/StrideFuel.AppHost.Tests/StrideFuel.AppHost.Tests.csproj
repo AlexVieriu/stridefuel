@@ -1,0 +1,20 @@
+<!-- Smoke test: starts the whole AppHost (Postgres in Docker + API) and checks /health. Needs Docker. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Testing" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Aspire\StrideFuel.AppHost\StrideFuel.AppHost.csproj" />
+  </ItemGroup>
+
+</Project>
