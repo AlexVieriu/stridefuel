@@ -7,7 +7,7 @@
 
 - I'm the only one working on the repo.
 - Until the beta I only release (put a tag); no deploy yet. From the beta, I deploy when a feature is done and tested, not when a sprint ends.
-- The repo is public since 2026-12-23. GitHub protects `main`: only a PR with green `build-test` and `gitleaks`, no force-push, also for me.
+- The repo is public. GitHub protects `main`: only a PR with green `build-test` and `gitleaks`, no force-push, also for me.
 
 ## Decision
 
