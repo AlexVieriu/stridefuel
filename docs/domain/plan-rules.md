@@ -39,9 +39,9 @@ The BMI steps are the usual health bands; what we do at each step is our own rul
 - **Only if it costs nothing:** when the added race would lower the peak of the user's race, the app leaves it out.
   The preparation is then longer than the block.
 - **From zero, or under 13 km a week:** 8 run/walk weeks first (minutes, 3 days a week), on top of the preparation.
-  "At least" for 5 km = 8 + 4. For the others = the first weeks where the peak passes the smallest peak below (half: 20 reach 25 km, 23 reach 31).
+  "At least" for 5 km = 8 + 4. For the others = the first weeks where the peak passes the smallest peak below (half: 20 reach 24.5 km, 23 reach 30).
 
-The 8 run/walk weeks, the same 3 days a week (O). The total includes 10 min of easy walking:
+The 8 run/walk weeks, the same 3 days a week (O). The total includes 10 min of easy walking. BMI under 18.5: week 8 = 11 + 1:
 
 | Week | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ The 8 run/walk weeks, the same 3 days a week (O). The total includes 10 min of e
 | First race = half | never under what someone from zero reaches at the same point, up to the smallest peak* | O |
 | Next races | last peak × 1.4 (under 60 km) or × 1.3 | O |
 | Normal limit | the table below × most run days picked (3 days 0.65 · 4 days 0.7 · 5 or more 1) | O |
-| From zero, up to 10 km | at most 28 km (longer races: the Normal limit) | O |
+| From zero, up to 10 km | at most 28 km. Half: the Normal limit. Marathon: the first-race rule, from 13 km | O |
 | Level | From zero (run/walk) = the Beginner numbers. Beginner → Intermediate after 1,000 km (20 × km a week at sign-up + km in the plan) | O |
 | Level for the limit | The level when the race block starts, also with only one race. Km counted before the app adds a race | O |
 | Already above the table | Normal keeps the km now | O |
@@ -102,20 +102,6 @@ The user picks the **most** run days (3–7). The km of the week decide how many
   only 1.6 km for each weekly run.
 - **Easy km too long for the easy days?** The easy part of the hard sessions grows, not the number of days.
 
-## Who can start a marathon plan
-
-⛔ unless all three are true (our own numbers, O). Then the app offers a 10 km or a half first, or a later date.
-
-1. **Enough time:** the Normal peak reaches the smallest peak (table above).
-2. **The user picks at least 4 run days.** With 3 days a Beginner's Normal limit is 75 × 0.65 = 49 km.
-3. **BMI under 30** when the race block (the last 16 weeks) starts.
-
-Fewest weeks for a Beginner with 4 or more run days:
-
-| Km a week now | 0, or under 13 | 13 | 20 | 30 | 39 or more |
-|---|---|---|---|---|---|
-| Weeks | 54 (8 run/walk + 46) | 46 | 34 | 23 | 16 |
-
 ## From week to week
 
 | Rule | Number | Source |
@@ -132,18 +118,20 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Session | Limit | Source |
 |---|---|---|
 | Long run | see [Long run](#long-run) | |
+| Hard sessions a week | 2; only 1 for Beginner, under 4 run days, lighter and taper weeks; none in recovery weeks | O |
+| From zero (first race) or BMI 30+ | 1 a week, always Threshold, only in the last 8 weeks | O |
+| Which one, with 1 a week | Repetition → Interval from 8 weeks before the race (marathon 10) → Threshold in the last 5 weeks | O |
+| Which one, with 2 a week | Repetition + Threshold → Interval + Threshold (same weeks as above) → Threshold + Interval in the last 5 | O |
+| From 1 to 2 a week | the 2nd one starts 2 weeks or more after a new run day, never in the last 5 weeks before a race | O |
+| The new 2nd session | for the first 3 weeks one of the two is always Threshold, the easiest to recover from | O |
+| No hard session | when the easy runs of that week would be under 2.5 km | O |
 | Threshold | 10% of the week, and 30 min (up to 64 km) · 36 (up to 113 km) · 45 (above) | D |
 | Interval | 8% of the week, at most 10 km | D |
 | Repetition | 5% of the week, at most 8 km | D |
-| Hard sessions a week | 2; only 1 for Beginner, under 4 run days, lighter and taper weeks; none in recovery weeks | O |
-| From zero (first race) or BMI 30+ | 1 a week, only in the last 8 weeks | O |
-| Which one, with 1 a week | Repetition → Interval from 8 weeks before the race (marathon 10) → Threshold in the last 5 weeks | O |
-| Warm-up + cool-down on a hard day | 3 km + 2 km; under 30 km a week 1.5 km + 1 km | O |
+| Length of a repeat | Threshold: one piece, from 8 km two equal parts · Repetition: 200 m | O |
+| | Interval: 1 km · pace over 5:00 a km 800 m · over 6:15 600 m | O |
 | Between repeats | easy jog: 400 m (Interval), 200 m (Repetition). Too tired → walk: hitting the paces matters most | O |
-| From 1 to 2 a week | the 2nd one starts 2 weeks or more after a new run day, never in the last 5 weeks before a race | O |
-| Which one, with 2 a week | Repetition + Threshold → Interval + Threshold (same weeks as above) → Threshold + Interval in the last 5 | O |
-| The new 2nd session | for the first 3 weeks one of the two is always Threshold, the easiest to recover from | O |
-| No hard session | when the easy runs of that week would be under 2.5 km | O |
+| Warm-up + cool-down on a hard day | 3 km + 2 km; under 30 km a week 1.5 km + 1 km | O |
 | Race week | at most 4 runs, the race included | O |
 | Rounding | every run to 0.5 km | O |
 | Minutes of a run | from the VDOT of that week (P5), updated every week after the run/walk weeks | O |
@@ -171,12 +159,12 @@ The longest of A, B and C, then the limits. Rounded down to 0.5 km.
 
 Example: Intermediate, 74 km a week, 5 days, before a half: A = 18.5 · B = 15.8 · C = 74 ÷ 3 = 24.7, at most 24 → **24 km**.
 
-| Longest run, Normal | Peak week | Long run | Time |
-|---|---|---|---|
-| Beginner, 25 km a week now, half in week 24 | 50 km | 16.5 km | 106 min |
-| Intermediate, 50 km now, half in week 16 | 80 km | 24 km | 134 min |
-| Intermediate, 50 km now, marathon in week 24 | 90 km | 30 km | 165 min |
-| Advanced, 70 km now, marathon in week 24 | 105 km | 35 km (weeks 19–21: 35, 30, 35) | 173 min |
+| Longest run, Normal, 5 run days | 10 km now | Peak week | Long run | Time |
+|---|---|---|---|---|
+| Beginner, 25 km a week now, half in week 24 | 1:00:00 | 50 km | 16.5 km | 115 min |
+| Intermediate, 50 km now, half in week 16 | 45:00 | 80 km | 24 km | 134 min |
+| Intermediate, 50 km now, marathon in week 24 | 45:00 | 90 km | 30 km | 165 min |
+| Advanced, 70 km now, marathon in week 24 | 40:00 | 105 km | 35 km (weeks 19–21: 35, 30, 35) | 173 min |
 
 30 km isn't forced: a slow runner reaches 180 min first, and a small week gives a shorter third.
 
@@ -201,9 +189,23 @@ comes from the goal race.
 - No lighter weeks before it, no recovery weeks after it: the km of the week and the peak of the goal stay the same.
 - Its time replaces the calculated VDOT (P10), so the paces change from that week.
 - ⛔ in the last 3 weeks before a marathon (2 before the others), in the run/walk weeks and in recovery weeks.
-- ⛔ when the biggest week before it is under the smallest peak for its distance (10 km: 15 km, half: 30 km).
-- Example: 40 km a week now, marathon in week 24, 10 km in week 18: the peak stays 80 km. Week 18 (65 km) = 10 km race
+- ⛔ when the biggest week before it is under the smallest peak for its distance ([table](#peak-week-the-most-km-in-one-week)).
+- Example: Intermediate, 40 km a week now, marathon in week 24, 10 km in week 18: the peak stays 80 km. Week 18 (65 km) = 10 km race
   with 5 km warm-up and cool-down, 16 km long run, easy 11.5 + 11.5 + 11 km.
+
+## Who can start a marathon plan
+
+⛔ unless all three are true (our own numbers, O). Then the app offers a 10 km or a half first, or a later date.
+
+1. **Enough time:** the Normal peak reaches the smallest peak ([table](#peak-week-the-most-km-in-one-week)).
+2. **The user picks at least 4 run days.** With 3 days a Beginner's Normal limit is 75 × 0.65 = 49 km.
+3. **BMI under 30** when the race block (the last 16 weeks) starts.
+
+Fewest weeks for a Beginner with 4 or more run days:
+
+| Km a week now | 0, or under 13 | 13 | 20 | 30 | 39 or more |
+|---|---|---|---|---|---|
+| Weeks | 54 (8 run/walk + 46) | 46 | 34 | 23 | 16 |
 
 ## What the program form says
 
@@ -229,7 +231,7 @@ Every ⛔ and ⚠ says why and what is possible instead.
 | Losing weight to a target under BMI 20 | ⛔ + the lowest allowed kg = 20 × height², rounded up |
 | Losing weight to a target at BMI 20–22 | ⚠ below BMI 22, losing weight no longer raises the VDOT |
 | Weight loss at the fast pace (1% a week) | ⚠ hard to keep: more hunger, worse sleep and training. 0.5% and 0.75% = ✓ |
-| Weight loss that needs a deficit over 1,000 kcal a day, at any pace | ⛔ + a slower pace (the need = kg × pace, R5; the date and the target don't change it) |
+| Weight loss that needs a deficit over 1,000 kcal a day (R5) | ⛔ + a slower pace (a later date or another target doesn't help) |
 | Target weight not reached by race day | ⚠ + the kg they will really reach |
 | Intermediate or Advanced without a race or test | ⛔ enter one, or choose Beginner: without it the app can't know the speed |
 | A plan that reaches 7 run days | ⚠ no rest day + when it starts |
