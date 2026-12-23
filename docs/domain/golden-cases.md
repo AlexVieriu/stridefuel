@@ -101,8 +101,8 @@ A runner with VDOT 40 on race day, 20 km a week at sign-up:
 
 **V13**, the first man, 107 → 72 kg, at most 5 run days, half in weeks 42, 68 and 114, marathon in weeks 94 and 132 (✓):
 
-- **From zero**, peak 86 km: 32.89 + 132 weeks of training = 45.51; × 68.9 ÷ 72 = 43.57; × 1.022 (P8) = 44.52 → **3:30:07**
-- **Beginner**, peak 89.5 km: 36.73 → 47.90; × 68.9 ÷ 72 = 45.85; × 1.029 = 47.18 → **3:20:12**, the same from 13, 20, 30 or 40 km a week now
+- **From zero**, peak 90 km: 32.89 + 132 weeks of training = 45.51; × 68.9 ÷ 72 = 43.57; × 1.03 (P8) = 44.87 → **3:28:45**
+- **Beginner**, peak 90 km: 36.73 → 47.90; × 68.9 ÷ 72 = 45.85; × 1.03 = 47.23 → **3:20:02**, the same from 13, 20, 30 or 40 km a week now
 
 ## Kcal rules, in the order the engine runs them
 
@@ -138,7 +138,7 @@ Calculations use exact values (BMR 1,440.25, not 1,440); only the results above 
 | K5 | Woman · 65 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Tue 5 · Sat 5 = 10 km |
 | K6 | Woman · 80 · 150 cm · 50 kg | moderate 0.75% = 0.38 kg | Sat 5 (run-walk) |
 
-Long runs in K1–K4 follow the 30% limit ([plan-rules.md](plan-rules.md)). K5 and K6 test only the kcal floor.
+Long runs in K1–K4 are 30% of the week ([rule A](plan-rules.md#long-run)). K5 and K6 test only the kcal floor.
 K3 and K4 need over 1,000 kcal a day (A = 1,045 and 1,210), so the program form blocks them. They test the second safety net: the engine
 caps the deficit for any input, for example a plan saved before a rule changed.
 

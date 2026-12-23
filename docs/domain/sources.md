@@ -12,6 +12,9 @@ Checked = the date someone read the page itself.
 | P14: the 5.7 safety margin | [Table of formulas][jackson-see]: its usual error | Only in a search summary: the page blocks reading | Not read |
 | P14: activity 1 and 3, limits 20–33 and 24–37; 30 and 50 km for the levels | Our rules. The scale gives 6 for 13 km a week; 3 is the careful choice | — | — |
 | Normal runs: at most 90 min, More km 120 | Our rule: without it, slow runners got five runs of 2 hours or more a week | — | — |
+| Growth 11–14% by level | Our rule, near [BJSM 2025][bjsm] | A run 10%+ over the longest of 30 days: more injuries | Not read (blocked) |
+| Long run: a third of the week, km limits | Our rule, close to Sage Canaday's plans | Daniels: 25–30%, so more risk | 2026-12-23 |
+| Long run: 180 min before a marathon | Our rule | Daniels stops at 150 min, also for a marathon | 2026-12-23 |
 | P8: marathon only | [Vickers, Vertosick 2016][vickers] | Riegel formula: fine to the half; marathon 10+ min too fast for half of them | 2026-12-22 |
 | P8: the 0.15 | [Tanda 2011][tanda] | 35 instead of 75 km a week: 7.6% slower at 5:30/km in training, 6.7% at 6:40 (ours 7.1%) | 2026-12-22 |
 | Fastest time accepted: M 12:35 · 26:11 · 56:51 · 1:59:30 | World records: 5 km · 10 km · half · marathon | [World Athletics][wa] | 2026-12-22 |
@@ -30,6 +33,7 @@ Checked = the date someone read the page itself.
 
 AND = Academy of Nutrition and Dietetics · DC = Dietitians of Canada · ACSM = American College of Sports Medicine.
 
+[bjsm]: https://pmc.ncbi.nlm.nih.gov/articles/PMC12421110 "Only a search summary was read"
 [wa]: https://worldathletics.org/records/by-category/world-records
 [who]: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
 [mifflin]: https://pubmed.ncbi.nlm.nih.gov/2305711/

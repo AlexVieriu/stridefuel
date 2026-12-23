@@ -67,7 +67,7 @@ The 8 run/walk weeks, the same 3 days a week (O). The total includes 10 min of e
 |---|---|---|---|
 | 5 km | 35 / 55 / 80 km | 80 km | – |
 | 10 km | 40 / 65 / 95 km | 95 km | 15 km |
-| Half | 55 / 75 / 105 km | 120 km | 30 km |
+| Half | 55 / 80 / 105 km | 120 km | 30 km |
 | Marathon | 75 / 90 / 105 km | 135 km | 50 km |
 
 \* From 13 km a week: half = 15 weeks (23 from zero − 8 run/walk weeks).  
@@ -88,7 +88,7 @@ The user picks the **most** run days (3–7). The km of the week decide how many
 - **Minutes of a normal run (O):** at most 90 in Normal, 120 in More km (up to half a km more, from rounding). Not for the long run.
   1. Over it → one more run day, up to the days picked: one new day at a time, 3 weeks apart. It stays until the race.
   2. Still over it → fewer km that week, but never under the km a week now. A hard session gets fewer repeats.
-  3. Example: woman, 70, 100 → 76 kg, marathon in week 54: 5 days = 59.5 km (before this rule: 78 km, runs up to 153 min), 7 days = 78 km.
+  3. Example: woman, 70, 100 → 76 kg, marathon in week 54: 5 days = 63 km (before this rule: 78 km, runs up to 153 min), 7 days = 78 km.
 - **From zero:** at most 4 days until the Normal plan adds up to 1,000 km (races included). After that week, up to the days picked.
   - A plan that stays under 1,000 km: 5, 6 and 7 can't be picked, and the form says why.
   - The peak limit × 0.7 (4 days) goes away only if the 1,000 km come before the race block starts.
@@ -121,7 +121,7 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Rule | Number | Source |
 |---|---|---|
 | Rhythm | 3 load weeks + 1 lighter week (88%) | O |
-| Weekly growth cap | at most +12% over the biggest of the last 3 weeks | O |
+| Weekly growth cap | over the biggest of the last 3 weeks, at most: From zero 11% · Beginner 12% · Intermediate 13% · Advanced 14% | O |
 | Growth limit (Normal) | hold 3 weeks, then + 1.6 km for each weekly run, at most + 16 km. From zero it starts at 13 km | D |
 | After a race | km already reached before the race don't count for the Normal growth limit | O |
 | Growth limit (More km) | first race: at most 20% above Normal · later races: one step (as above) every 4 weeks, never under Normal | O |
@@ -131,10 +131,7 @@ Fewest weeks for a Beginner with 4 or more run days:
 
 | Session | Limit | Source |
 |---|---|---|
-| Long run | 30% of the week (25% from 64 km), at most 150 min | D |
-| Long run with few run days | 3 days: 40% of the week · 4 days: 30% also from 64 km | O |
-| Long run, last 10 weeks before a half or marathon | 40% of the week (30% from 64 km); half: only up to 16 km (75% of the race) | O |
-| Long run, growth | at most 3 km more than the longest of the last 4 weeks | O |
+| Long run | see [Long run](#long-run) | |
 | Threshold | 10% of the week, and 30 min (up to 64 km) · 36 (up to 113 km) · 45 (above) | D |
 | Interval | 8% of the week, at most 10 km | D |
 | Repetition | 5% of the week, at most 8 km | D |
@@ -151,6 +148,38 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Rounding | every run to 0.5 km | O |
 | Minutes of a run | from the VDOT of that week (P5), updated every week after the run/walk weeks | O |
 
+## Long run
+
+The longest of A, B and C, then the limits. Rounded down to 0.5 km.
+
+| | Rule | When | Source |
+|---|---|---|---|
+| A | 30% of the week · from 64 km with 5 or more days 25% · with 3 days 40% | every week | D; the 40% and 4 days: O |
+| B | 40% of the week (from 64 km 30%), at most 15.8 km (75% of a half) or the marathon limit of C | last 10 weeks before a half or marathon, load weeks | O |
+| C | **a third of the week**, at most the km below | the same weeks as B | O, close to Sage's plans |
+
+| C, at most | From zero, Beginner | Intermediate | Advanced |
+|---|---|---|---|
+| Half | 19 km | 24 km | 26 km |
+| Marathon | 30 km | 32 km | 35 km |
+
+| Limit | Number | Source |
+|---|---|---|
+| Growth | over the longest of the last 4 weeks: the same % as the weekly growth cap, or 1 km if that is more | O ([sources.md](sources.md)) |
+| Time | 150 min | D |
+| Time, last 10 weeks before a marathon | 180 min in load weeks, but never over 150 min two weeks in a row | O |
+
+Example: Intermediate, 74 km a week, 5 days, before a half: A = 18.5 · B = 15.8 · C = 74 ÷ 3 = 24.7, at most 24 → **24 km**.
+
+| Longest run, Normal | Peak week | Long run | Time |
+|---|---|---|---|
+| Beginner, 25 km a week now, half in week 24 | 50 km | 16.5 km | 106 min |
+| Intermediate, 50 km now, half in week 16 | 80 km | 24 km | 134 min |
+| Intermediate, 50 km now, marathon in week 24 | 90 km | 30 km | 165 min |
+| Advanced, 70 km now, marathon in week 24 | 105 km | 35 km (weeks 19–21: 35, 30, 35) | 173 min |
+
+30 km isn't forced: a slow runner reaches 180 min first, and a small week gives a shorter third.
+
 ## Around a race (% of the peak)
 
 | Race | Weeks before | Race week, without the race | Weeks after | Next load week |
@@ -160,7 +189,7 @@ Fewest weeks for a Beginner with 4 or more run days:
 | Marathon | 75% · 60% | 30% | 35% · 50% · 65% | 72% |
 | **Half on the way** | 80% | 40% | 70% | 80% |
 
-With More km, the next load week is at most 80%. After a half or marathon the +12% cap keeps it lower. All our own numbers (O).
+With More km, the next load week is at most 80%. After a half or marathon the weekly growth cap keeps it lower. All our own numbers (O).
 
 **On the way** = a race before a bigger goal, chosen by the user or added by the app. It never lowers the km of the goal: the peak limit
 comes from the goal race.
@@ -182,7 +211,7 @@ Every ⛔ and ⚠ says why and what is possible instead.
 
 | The user enters | Answer |
 |---|---|
-| A target weight that isn't under the weight now, with a weight-loss pace | ⛔ type a lower target, or choose "Keep the weight" |
+| A target weight that isn't under the weight now, with a weight-loss pace | ⛔ type a lower target, or choose "Keep weight" |
 | Intermediate under 30 km a week now, or Advanced under 50 | ⛔ choose Beginner (or Intermediate). The race time still counts, so the paces stay right (O) |
 | Beginner with more than 75 km a week now | ⛔ choose Intermediate, which needs a race or a test |
 | Km a week now ÷ run days now over 20 (100 km ÷ 3 days = 33 km a run) | ⛔ check the km or the run days (from 13 km a week) |
