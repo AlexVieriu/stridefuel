@@ -1,7 +1,7 @@
-# Golden cases (DRAFT, SF-17)
+# Golden cases
 
 A golden case = known inputs → the exact expected output. Each one becomes an engine test; a changed number means a changed rule.
-Status: **draft, ready for review**: VDOT and race goals (V1–V13), kcal (K1–K6). Sources: [sources.md](sources.md).
+Status: **approved 2026-12-23**: VDOT and race goals (V1–V13), kcal (K1–K6). Sources: [sources.md](sources.md).
 
 ## VDOT rules (running fitness as one number; Daniels / Gilbert)
 
