@@ -1,13 +1,13 @@
 # ADR 0008: GitHub Flow with squash merge
 
 - **Status:** Accepted
-- **Date:** 2026-11-03; updated 2026-12-17 (one branch per feature, what protects `main` today)
+- **Date:** 2026-11-03; updated 2026-12-23 (repo public, `main` protected)
 
 ## Context
 
 - I'm the only one working on the repo.
 - Until the beta I only release (put a tag); no deploy yet. From the beta, I deploy when a feature is done and tested, not when a sprint ends.
-- Today nothing on GitHub protects `main`: branch protection needs GitHub Pro or a public repo. Until the repo is public, a pre-push hook on my PC stops a direct push.
+- The repo is public since 2026-12-23. GitHub protects `main`: only a PR with green `build-test` and `gitleaks`, no force-push, also for me.
 
 ## Decision
 
@@ -51,5 +51,4 @@
 ## Revisit when
 
 - Someone else joins → smaller branches, one per task (1–3 days), because a colleague must review each one.
-- The repo goes public → turn on branch protection for `main` and CodeQL in CI.
 - I need to support two or more versions at the same time (e.g. app v1.2 and v1.3 in the stores) → add release branches (release/1.2) for fixes to the old version.
