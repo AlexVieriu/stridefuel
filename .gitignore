@@ -485,3 +485,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Duende's private signing keys (made at runtime)
+src/Hosts/StrideFuel.Identity/keys/

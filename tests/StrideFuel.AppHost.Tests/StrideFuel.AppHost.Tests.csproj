@@ -1,4 +1,4 @@
-<!-- Smoke test: starts the whole AppHost (Postgres in Docker + API) and checks /health. Needs Docker. -->
+<!-- Smoke test: starts the whole AppHost (Postgres in Docker + API + Identity) and checks /health. Needs Docker. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

@@ -1,0 +1,14 @@
+<!-- The login server (Duende IdentityServer). Issues the tokens; the API never sees a password. -->
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Duende.IdentityServer" />
+    <!-- Only to replace the vulnerable version that Duende brings -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Aspire\StrideFuel.ServiceDefaults\StrideFuel.ServiceDefaults.csproj" />
+  </ItemGroup>
+
+</Project>
