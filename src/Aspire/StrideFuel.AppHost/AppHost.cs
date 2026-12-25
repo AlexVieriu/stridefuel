@@ -12,6 +12,10 @@ builder.AddDotnetProject("api", "../../Hosts/StrideFuel.Api/StrideFuel.Api.cspro
     .WaitFor(db)
     .WithHttpHealthCheck("/health");
 
+// The login server. No database yet.
+builder.AddDotnetProject("identity", "../../Hosts/StrideFuel.Identity/StrideFuel.Identity.csproj")
+    .WithHttpHealthCheck("/health");
+
 builder.Build().Run();
 
 // Public for the smoke test.
